@@ -1,32 +1,41 @@
-# Dr.odds User Guide
+# Dr.odds help in English
 
-This guide explains how to use the Dr.odds site and app in clear, everyday language. The menus you see can vary with your role, the club you opened, its permissions, and which features are enabled there.
+[فارسی](../fa/README.md) · [Main index](../README.md)
 
-## Choose a language
+Start with the job you want to do. Your web or mobile screen can differ with the release, account, current club, membership, permissions and features available there.
 
-- [English guide](README.md)
-- [راهنمای فارسی](../fa/README.md)
+## Player and account help
 
-## Find the right guide
-
-| If you are… | Start here |
+| Question | Guide |
 |---|---|
-| New to Dr.odds | [Getting started and the main menu](start-here.md) |
-| A player | [Player lobby and menus](player.md) |
-| Ready to play | [Game guide](games.md) |
-| Looking for your wallet, shop or history | [Wallet, shop and data](shop-wallet-data.md) |
-| A club owner | [Club owner guide](club-owner.md) |
-| A manager or another club role | [Club roles and access](club-team.md) |
-| A super admin | [Super admin guide](super-admin.md) |
-| Managing platform-wide settings | [Platform settings and feature controls](platform-settings.md) |
-| Looking for help | [Help and troubleshooting](help.md) |
+| How do I register, sign in, switch accounts or change the app language? | [Getting started on web and mobile](start-here.md) |
+| How do I secure my account, reset a password or manage personal settings? | [Account security and settings](account-security.md) |
+| How do I find and join my club, see my profile or use Inbox and Friends? | [Player guide](player.md) |
+| How do I buy items, check diamonds, top up a club wallet or equip an item? | [Wallet, Shop and Inventory](shop-wallet-data.md) |
+| Where are my results, leaderboard, replay, match analysis and shared links? | [Data and match history](data.md) |
+| What should I do when something is missing, a payment is pending or play is interrupted? | [Help and troubleshooting](help.md) |
 
-## A few useful distinctions
+## Game help
 
-- **Diamonds** belong to your platform account. **Club currency** belongs to one club and uses the symbol chosen by that club. Check the currency and amount shown on the page before you purchase, transfer or join a game.
-- An account does not automatically have admin rights. Your role and the club owner’s access settings determine which club menus you can open.
-- Some options appear only when a feature is enabled or available for that club. This can affect games, music, appearance settings and other owner tools.
-- Screenshots in this guide are examples of the interface. Names and amounts shown in them are sample values; they do not represent anyone’s live account or club.
-- If an option is missing, check the active account and club first. Then ask the club owner or support whether your role can use that feature.
+| Game or format | Guide |
+|---|---|
+| Find a game, resume a match, or distinguish the formats | [Game guide](games.md) |
+| Find, join, host or play a Backgammon table | [Backgammon](backgammon.md) |
+| Register for a competition, find your table or manage a bracket | [Tournaments and Sit & Go](tournaments.md) |
+| Join a Poker test table and read its controls | [Poker](poker.md) |
+| Read a Roulette table, betting window and result | [Roulette](roulette.md) |
+| Find club Slot Machine, read combinations and view history | [Slot Machine](slot-machine.md) |
+| Use table messages, voice and livestreaming | [Game communication](game-communication.md) |
 
+## Club owner and team
 
+- [Club profile, creation, management and ownership](club-owner.md)
+- [Roles, permissions, members, invitations and organization](club-team.md)
+- [Club shop, currency, payment, game and operating controls](club-operations.md)
+- [Club Story, pop-ups, appearance, music, unions and club structure](club-community.md)
+
+## Super admin
+
+- [Club and player management, review queue and game pricing](super-admin.md)
+- [Platform toggles, banners, entry pop-ups, themes and loading image](platform-settings.md)
+- [Platform shop, payment gateways, diamond packages and adjustments](admin-commerce.md)

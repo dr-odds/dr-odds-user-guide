@@ -1,85 +1,104 @@
-# Super admin guide
+# Super admin: clubs, players and game pricing
 
-Super admins can manage parts of the whole platform. Changes in these pages can affect club owners, players, products or game charges. Before saving, review the page, the target account or club, and every value you selected.
+**Audience:** Platform super admins. Club owners and club managers use [Club owner](club-owner.md) and [Club team](club-team.md) instead.
 
-## Find the admin pages
+Open **Super admin** from the platform lobby. Some shortcuts sit directly on Home, and others are reached through **Platform settings**, **Banner**, or a game or club detail page. Check the selected club and account before saving. Admin controls, particularly global availability and pricing, can affect more than one club.
 
-Open **Super admin** from the lobby or the platform shortcuts. The Super admin page contains the main sections and cards.
+![Older example of Home showing club selection and platform admin shortcuts](../media/platform-lobby-en.png)
 
-![Example of the platform lobby and super-admin shortcuts](../media/platform-lobby-en.png)
+1. Club selection provides context for club actions.
+2. Use Search for a club or Create club when available.
+3. Platform shortcuts open separate admin pages. The current layout and shortcut list can vary.
 
-1. The selected club card provides context for club-level actions.  
-2. Search or create a club; creating clubs can be disabled by a platform setting.  
-3. Platform shortcuts include Platform Games, Diamond transfer, Platform settings, Feature controls and Club management.
-
-The admin navigation includes **Super admin, Platform games, Shop, Diamond packages, Owner diamonds and Diamond transfer**. The lobby may also provide shortcuts for **Platform settings, Feature controls, Club management and Player management**.
-
-## Platform games
-
-**Platform games** lists installed games and their current availability. Open a game to review its settings:
-
-- **System name:** The game’s system label. Use the name visible to users when writing help for players.
-- **Game name shown in clubs:** The name used in club cards and lists.
-- **Game card image:** Replace, crop and save the image shown to users.
-- **Game and format availability:** A game or one of its formats can be enabled or disabled.
-- **Game running costs:** Fees may be separate for Single, Sit-and-Go and Tournament play, and may be charged overall or per game.
-
-The game’s purchase or sale price is managed in **Shop**. Do not confuse a license price with its running cost. Before disabling a game, read the page and consider the effect on clubs that use it.
-
-## Platform shop
-
-In **Shop**, open a product or category to review it. Depending on the product, you may be able to change its name, description, group, diamond price, image, stock and sale status.
-
-- If stock is limited, review the remaining quantity; zero may mean the item is sold out.
-- Check the buyer-facing price and description before turning an item on sale.
-- Access or recurring products may have eligibility and duration rules. Read the product description carefully.
-- After saving, review how the product appears in the shop.
-
-## Diamond packages
-
-**Diamond packages** are the packages available to club owners. Set the number of diamonds and the USD price. Only active packages are offered to owners. Check the package amount and price separately before enabling it.
-
-## Owner diamonds
-
-**Owner diamonds** shows owner balances and purchase requests. Confirm a request only after its payment reference has been matched and verified according to your organization’s process. If the payment cannot be verified, do not confirm the request. Avoid using live account details in public help images.
-
-## Diamond transfer
-
-In **Diamond transfer**, find the account using the identifier accepted by the page, then choose whether to add or deduct diamonds and enter the amount. Before saving:
-
-1. Confirm the selected account is the intended one.
-2. Read the operation type: add or deduct.
-3. Review the amount; this is an account adjustment and does not change the super admin’s own diamond balance.
-4. After saving, review the result in the filtered financial report.
-
-The report can be filtered by date, account, category and transaction type. Categories may include admin adjustments, game runs and refunds, game licenses, diamond purchases, shop purchases and team transfers. Check the filters before exporting.
-
-## Home-page banners
-
-If **Banners** is available in your version, use it to arrange the carousel at the bottom of the home page. For each banner, set its image, order, visibility and click destination. Add both English and Persian image descriptions so the image is described in either language.
-
-1. Select **Add banner** to create a row, or **Remove banner** on a row you want to delete.
-2. Choose and crop the image in the preview frame. The crop is **1472 × 680**. Source JPG, PNG or WebP files can be up to 12 MB; the saved, compressed image must be under 600 KB.
-3. Choose what a click does: nothing, open a menu, open a club, join a club, open a tournament or go to tournament registration. Enter the correct club or tournament ID when the selected destination asks for one.
-4. Review the order and visibility of every banner, then select **Save**. The page saves its changes together.
-
-A tournament banner does not join or register a player by itself. The player still needs to meet the regular membership, capacity, password and entry-fee requirements, and must complete the normal join or registration steps. After saving, open the home page and check the destination.
-
-## Platform settings and feature controls
-
-**Platform settings** controls options such as club creation and menu visibility. **Feature controls** can enable or pause features such as registration and streaming, with exceptions for a club or account. These changes can affect other people. Check the target and scope before applying a change. See [Platform settings and feature controls](platform-settings.md) for the step-by-step guide.
+| Task | Where to start |
+|---|---|
+| Review a club or see its players, live games, running costs and transactions | **Club management** → select the club |
+| Review a new club or a proposed club profile change | **Admin notifications** → **Pending reviews**, or open the pending club in **Club management** when its review is offered |
+| Look up a platform player | **Player management** |
+| Configure game availability and costs | **Platform games** |
+| Manage products, diamond packages and payment options | [Platform shop, diamonds and payment controls](admin-commerce.md) |
+| Manage features, presentation and announcements | [Platform settings and announcements](platform-settings.md) |
 
 ## Club management
 
-Search for a club by name, ID or address, or filter by its status. Open a club to review its summary and use the **Players, Live games and Finance** tabs.
+1. Open **Club management**. Under **Find a club**, search by club name, ID or address and choose **Search**.
+2. Use **Club status** to find Active, Suspended, Pending approval or Pending deletion clubs. Clear the filter if you know the club exists but it doesn't appear.
+3. Check the displayed club ID before opening the result. Similar names can identify distinct clubs.
+4. Choose the relevant tab:
 
-- **Players:** Search members and filter by active, invited or suspended status.
-- **Live games:** Filter by game and review the available live sessions.
-- **Finance:** Choose dates, transaction type, report subject and direction. Apply the filters, read totals and transaction count, then export the matching result to Excel if needed.
+| Tab | What it shows and how to use it |
+|---|---|
+| **Players** | Search that club’s members. Use **Membership status** to narrow to active, invited or suspended members. Review the actual game counts beside the membership. |
+| **Live games** | Filter by game. Check the format, current status and capacity. **Enter**, when available, follows the usual game entry, membership and wallet rules. A match already in progress may be viewable rather than joinable. |
+| **Games** | Open a game already licensed to the club to review its running-cost schedule. This tab may be absent in older versions. |
+| **Finance** | Review transactions or change financial settings when those panels are available. Use the date range, transaction type, report subject and direction before comparing totals. |
+
+![Persian example of the club directory with search, filters and club cards marked](../media/club-directory-fa.png)
+
+1. Enter the club name, ID or address. 2. Narrow the status and choose Search. 3. Check the club ID and open its result.
+
+### Export the club financial report
+
+1. Open **Club management → [club] → Finance**.
+2. Select **From date** and **To date** for the period you are checking.
+3. Set **Transaction type** (such as member transfer, game entry, prize or slot fund movement) and **Report subject** (such as club treasury or a specific member when listed).
+4. Choose **All movements**, **Incoming only**, or **Outgoing only**. Direction is relative to the chosen subject.
+5. Select **Apply filters** and compare **Total incoming**, **Total outgoing**, and the transaction count.
+6. Select **Export Excel** to export the matching result. **Reset** clears the filters. For a player, a separate single-game club-fee summary may follow the person and dates independently of the transaction type and direction filters.
+
+![Club finance example with tabs, report filters and Excel export marked](../media/club-finance-report-en.png)
+
+1. Select Finance. 2. Set the dates, type, subject and direction. 3. Export the applied result to Excel.
+
+A report can be empty because the dates, subject or movement filters are too narrow. An entry hold, its settlement and its later release are separate movements. Read the type and subject before concluding a player was charged twice. Share exports only with staff authorized to see the selected club and accounts.
+
+### Set club chip issuing and exclusive packages
+
+- **Allow owner to issue free chips** in **Finance** controls whether the club owner can issue chips without buying them. If off, the owner has to buy club chips with diamonds from Shop when a package is available. Save **Financial settings** and check the result before telling the owner which option to use.
+- Under **Exclusive chip packages**, select **Add package** or edit the existing one. Enter a name, optional description, a positive whole chip amount and a positive whole diamond price, and set **Available in this club’s Shop**. Save and verify the availability status. **Archive** makes a package unavailable. If creation is unconfirmed and **Retry save** appears, retry the same request before changing the fields.
+- Each exclusive package is offered to the owner of that club and credits the owner’s wallet in that club’s currency. The generic conversion package in the [platform shop](admin-commerce.md) has a separate audience and setup.
+
+## Review new clubs and profile changes
+
+Open **Admin notifications → Pending reviews** and choose **Review request**. A new club awaiting approval does not appear in search and cannot accept new members. A club profile change can also require approval. The published version stays visible while the proposal is pending.
+
+1. Read who submitted the request and when. Confirm which club you are reviewing.
+2. Compare **Published** and **Proposed** values. Review the displayed name, description, images, logo and contact links that changed.
+3. Add an optional review note when it would help explain your decision to the owner. The page indicates that the note is emailed to them.
+4. Choose **Approve** or **Reject request**, and confirm only after checking the target. A rejected profile edit leaves the published values unchanged.
+5. If the page reports that someone else reviewed or changed the request, use **Refresh request** and check the current status before acting again.
+
+**Email recipients** sets who receives platform review alerts. Add each valid address in its own row, remove blank or obsolete rows and save. The list only sends notifications. Super admin access must be assigned separately through the platform’s authorized process.
 
 ## Player management
 
-In **Player management**, search the platform’s players by name, username, email or player ID. Each row also shows the number of associated clubs. Open a player to review account details, club memberships, verified club-currency balances and actual game activity.
+1. Open **Player management** and search by name, username, email or player ID.
+2. Open the matching account and check the player ID. Use **Previous** and **Next** when several result pages match.
+3. Review the account overview and **Club memberships**. A user can have different membership status, game counts, and wallet state in each club.
+4. On the relevant membership, review the verified club-currency balance if present, **Last game**, and **Live games** when displayed. **No wallet** and a zero balance describe different states.
 
-Use these details to handle that player’s request. Match the account and club before taking action. Never include a real name, email, account ID or balance in a public screenshot, message or help guide.
+Use this view to investigate a specific, authorized request. Club balances in this view are distinct from platform diamonds. Use [Diamond transfer](admin-commerce.md) for platform diamond adjustments. Keep account details in the appropriate private support channel.
 
+## Platform games
+
+Open **Platform games** and expand the installed game. The display name and game card image affect the appearance of the game in clubs. Review availability both for the whole game and for each variant. Changing a display label leaves the rules for that variant in place. Use **Shop** to manage the game licence price and audience.
+
+### Set running costs and tiers
+
+- The **Single** running cost is listed separately. For **Sit-and-Go** and **Tournament**, set the **Overall** and **Per game** prices. The owner pays the overall event fee plus any applicable fee for each game. This pricing is distinct from the participant’s entry amount in club currency.
+- **Player tiers** override the overall event fee using the highest threshold met by the actual number of participants at the first start. Late entrants do not recalculate that first overall fee.
+- **Club member tiers** replace the complete schedule at the highest matching count. The count uses active human club members and excludes the owner, invited and suspended accounts, and bots. Each threshold must be unique within its group.
+- **Club-specific prices** lists clubs with a licence for this game. Pick the club by name or ID, turn on **Use custom prices**, fill the complete schedule and save. Turn the custom switch off and save to use platform pricing again. New starts use the saved prices. An event’s overall fee stays fixed after its first start.
+- If the **Games** tab is available in club details, its game row leads to that club’s pricing. If the club is missing from the pricing list, first check the searched name/ID and whether it holds the game licence.
+
+### Configure Backgammon bots and analysis
+
+On a version with **Bots and analysis**, open it under Backgammon. Review Beginner, Intermediate, Advanced and Grandmaster bot settings separately. For each level, the three move-selection percentages must be whole values totaling 100%. They describe move selection, while **Maximum move error** limits the allowed error on the 0–1 range. Read any difference the editor displays between the post-game analysis depth and the Grandmaster depth. Save once valid and check the confirmation. Already started games keep their settings. If someone changed the settings elsewhere, reload the saved values and compare them before retrying.
+
+## Common questions
+
+**Can a club owner use these pages?** Access requires the platform super admin role. A club owner can manage their own club using [Club owner](club-owner.md).
+
+**Why are the club’s game fees different from the platform default?** Check for a complete club-specific schedule, then look at the club member tier and, for an event, the participant count at its first start.
+
+**Why can a player see the old club logo after an edit?** The profile change may be awaiting review. Compare Published and Proposed on the pending request and check the decision status.

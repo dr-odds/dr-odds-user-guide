@@ -1,81 +1,100 @@
 # Club owner guide
 
-A club owner manages one club. Club-owner tools affect that club; they are different from super-admin tools that manage the whole platform.
+Use this guide to create a club, update its profile, set up its team, and manage the club’s availability. Start in **Home**, select your club’s card, and scroll to the club management buttons. Before an edit, check the club name and your active account. Your role and access can differ across clubs.
 
-## Open club management
+- [Club roles, invitations and moderation](club-team.md)
+- [Games, shop, balances and club fees](club-operations.md)
+- [Story, pop-ups, sound, appearance, unions and Split Club](club-community.md)
 
-Select your club card from the lobby. The club-management area is on the club’s own page and may continue below the visible screen. The options shown depend on your permissions and which features are available for that club.
+![Example of club management and bottom navigation](../media/club-home-en.png)
 
-![Example of a club profile and owner-only rows](../media/club-home-en.png)
+1. **Profile** opens the club’s visible details.
+2. **Roles** opens the role list if the club and account have access.
+3. The bottom bar opens member areas such as **Inbox**, **Wallet** or **Data**. The management buttons are on the club’s home page.
 
-1. **Profile** opens the club profile and appearance details.  
-2. **Roles** opens role ordering and names.  
-3. The bottom navigation remains available while you move between club pages.
+The image illustrates the position of the controls. The available buttons, names and layout can vary by release, permissions and purchased features. For a role with management access, return from the game lobby with its back arrow to look for the club management buttons. An ordinary player may go directly to the only active game.
 
-## Club profile
+## Create a club
 
-Open **Profile** from the club management menu. You may see:
+![Example of an owned club card and the Create Club button](../media/owned-club-card-en.png)
 
-- **Club name:** The name shown on club cards and lists. If another club already uses it, choose a unique name.
-- **Club image:** Choose and crop a square image so it fits the club card.
-- **Header logo:** Replace or remove a custom header mark. You may also be able to return to the Dr.odds logo.
-- **Club currency icon:** Choose a symbol or upload an allowed image. Make it easy for members to tell this currency apart from platform diamonds.
-- **Exchange ratio:** If your club needs to take part in a cross-club tournament or arrangement, read the on-page explanation and enter the agreed rate. Leave it blank if you do not need that option yet.
-- **Contact details:** These may be optional. Read the note by the field to see whether it is visible to other people.
+The crown in the corner of the card identifies a club you own. The **Create Club** and **Search Club** buttons are below the cards. A card marked **Under review** has a pending review.
 
-![Example club profile settings](../media/club-profile-en.png)
+1. From the main lobby, select **Create club**. If it is missing or marked unavailable, check whether club creation is enabled for your account.
+2. Enter a unique **Club name** with 2–80 characters. Add a description of up to 2,000 characters if the form offers it. A short explanation of who the club is for and how to request membership helps prospective members.
+3. Choose a square **Club image** or keep the default displayed in the form. Position and zoom the image in the crop preview. If you add a **Header logo**, use the separate wide crop. **Use Dr Odds logo** restores the default header.
+4. Set the required **Club currency icon**. Choose a single emoji sticker or upload an image and crop it inside the circle. Members use this symbol to identify the balance and entry amounts for your club.
+5. Select **Create club**. If the page says the new club is under review, continue to **Profile** to see its status. During that review, the club cannot accept members and does not appear in club search. Wait for approval before sharing invitations. Check the displayed reason if the request is rejected.
 
-1. Club name field.  
-2. Club image.  
-3. Currency symbol and related options further down the page.
+The account that creates the club becomes its Owner. Creating the club does not buy games or club features. See [Club operations](club-operations.md) to set them up.
 
-Review the whole form before saving. Then reopen the club lobby to check the name, image and symbol.
+## Edit the club profile
 
-## Members and organization
+Open **Club management → Profile**. Review available fields before you save.
 
-Open **Organization** to browse club members, roles and reporting order. Search or filter by role to find someone. Expanding a member card may show more information and actions you are allowed to take.
+| Field | What the user sees and what to enter |
+|---|---|
+| **Club name** | The name on club cards and in searches. Use a unique name, 2–80 characters. |
+| **Description** | Optional club introduction when shown. Use up to 2,000 characters. |
+| **Club image** | Square image shown on the club card. Choose JPEG, PNG or WebP, then drag and zoom in the crop. The final image is optimized to at most 300 KB. |
+| **Header logo** | Wide mark for the header. Crop to 1090 × 332. Transparency is preserved and the final file is limited to 300 KB. **Use Dr Odds logo** resets it. |
+| **Club currency icon** | A single emoji sticker or a circular image. Position it in the crop preview. The final image is limited to 300 KB. Check how well the symbol stands out next to amounts. |
+| **Contact details** | Optional owner fields for phone, Instagram, Facebook and Twitter / X. A social handle or profile link can be used. The page explains that these details are shared with members when you join the club owners group. Enter only the club contact details you want those people to see. |
 
-- Review membership status to distinguish active, invited and suspended accounts.
-- Join requests have their own view. If auto-approval is enabled, new requests may be accepted without a manual review.
-- Change role order under **Roles**; Organization shows how a member relates to the roles above them.
-- Changing a member’s role affects their access to this club. Check the new role before saving.
+![Annotated example of the club profile](../media/club-profile-en.png)
 
-See [Club roles and access](club-team.md) for details.
+1. Name used on the club card.
+2. Square club image.
+3. Club currency icon.
 
-## Invite to Club
+Select **Save**. If the page says your changes are under review, members continue to see the current profile. Fields marked **Pending approval** are temporarily locked. Other fields can still be edited. If a review was rejected, read the reason on the page, revise the relevant fields and submit again. If the page reports that the profile changed during editing, refresh its current values before saving.
 
-The invitation page can show a public ID, referral code, membership link and a share option. If adding by email is available, enter the member’s email and choose the right role.
+If a currency reference ratio appears in your release, read its help. It is a reference for cross-club play. Setting it does not move diamonds or club currency. When configuring a union, follow the rate shown on the **Unions** form.
 
-1. Confirm the selected club is the one you intend to invite someone to.
-2. Choose a role that matches the person’s actual responsibilities. Do not assign the owner role for routine tasks.
-3. Share the invitation link or code only with the intended recipient.
-4. Follow the request from the member list.
+## Find the right club management menu
 
-## Other owner tools
+| What you want to do | Menu and guide |
+|---|---|
+| Add a role, assign access, change who reports to whom | **Roles**, **Permissions**, **Organization**. See [Club roles and access](club-team.md). |
+| Add or invite a member, review requests, restrict a game | **Invite to Club**, **Organization → Join Requests**, **Ban Player**. See [Club roles and access](club-team.md). |
+| Buy a capability, set resale prices, issue items | **Club Shop** or [Club operations](club-operations.md). |
+| Enable games, change table rules, configure club fees | **Games**, **Club fee**, **Slot Machine**, **Club backgammon bots**, **Officer**. See [Club operations](club-operations.md). |
+| Set club currency transfer rules, send diamonds, or enable payment | **Exchange** management, **Diamond Transfer**, **Club payment gateway**. See [Club operations](club-operations.md). |
+| Edit the media or look of the club | **Club Story**, **Pop-Up Notification**, **Sound Settings**, **Appearance**, **Club themes**. See [Club community and appearance](club-community.md). |
+| Share games with another club or move a branch | **Unions**, **Split Club**. See [Club community and appearance](club-community.md). |
+| Change whether members can enter, transfer ownership, or remove a club | **Settings**. Follow the steps below. |
 
-Depending on the club, you may also see:
+**Why can I see a menu in one club but not another?** Check whether your membership is active, the owner assigned the relevant permission, a personal access setting replaces your role’s access, the club has the required license, and the platform makes the menu available. A permission can make a feature accessible when licensed. It does not buy the feature. Ownership does not make the club eligible for every product.
 
-- **Roles and Permissions:** Create or reorder team roles and select which menus each role or member can use.
-- **Exchange:** Choose whether members may transfer club currency only within their organization branch or more broadly.
-- **Shop:** Review products and options available to the account or club. Check which balance will be used and the displayed price before buying; see [Wallet and shop](shop-wallet-data.md).
-- **Diamond Transfer:** Transfer platform diamonds from the owner to an eligible member when this option is available; carefully verify the recipient and amount.
-- **Games:** Enable purchased games, set a club display name, choose available formats and review game limits. Game license prices are handled in the shop; the club’s running costs are shown separately.
-- **Rake:** Review the available rake or rake-back settings for eligible games.
-- **Slot Machine:** Set whether play is enabled, which wagers are allowed, the payout multipliers and the prize fund. See [Game guide](games.md) and the [annotated owner settings](../media/slot-settings-fa.png).
-- **Pop-Up Notification, Club Story and Unions:** Share information with club members or manage a club story and relationships with other clubs.
-- **Appearance:** Update visual details available for the club.
-- **Background Music:** Choose music for the lobby and game screens, preview it, then save. Leaving a destination empty may keep its previous track. Each track can be up to 5 MB in MP3, M4A, WAV, Ogg or FLAC format when accepted by the page.
-- **Settings:** Review remaining club options and the owner-transfer route when it is available.
+## Temporarily close or reopen a club
 
-Some tools appear only when their feature is available for the club or your role. If an item is missing, check the club and ask an owner before assuming the page is broken.
+1. Open **Club management → Settings** and find **Temporarily disable club**.
+2. Turning this on applies the availability change. Members return to the main lobby, and the club card remains visible in grayscale. Members cannot use the club until it is enabled again.
+3. To reopen the club, use its **Settings** and turn the switch off. Check for the success message and the active club card.
 
-## Transfer club ownership
+A person with delegated **Settings** access may be able to pause or reopen the club when this access is offered. Only the owner can use the removal or ownership transfer steps. The required Dr Odds Club cannot be paused, transferred or removed through these settings.
 
-Transferring ownership is a significant change. Choose a member of the same club and read the explanation first. The new owner may receive your role and place in the club organization, and your own access may change. A verification code is required to finish.
+## Transfer ownership to an active member
 
-![Annotated example of the ownership-transfer review](../media/owner-transfer-en.png)
+1. Open **Settings → Owner Transfer**. Read the warning and check the club name first.
+2. Search the active members by name, email, ID or role. Choose the person who should become Owner. Check the selected member and their current role.
+3. Select **Send verification code**. Check your account email at the masked address shown by the form.
+4. Enter the six-digit code in **Email verification code**. Complete **Transfer ownership** only after verifying the selected member. Choosing a different member clears the current verification step.
+5. On success, return to the club and review your new access. The selected member becomes Owner. You take their previous role and exact place in the organization, including their direct reports.
 
-1. Read what the transfer changes.  
-2. Search for the intended member and verify their name.  
-3. Request the verification code only when you intend to proceed. Never share the code. Close the page if you are not transferring ownership.
+![Annotated example of the ownership transfer page](../media/owner-transfer-en.png)
 
+1. Warning about the change to roles.
+2. Member search and selection.
+3. Verification action. Enter the code in your own form only.
+
+If the code does not arrive, check the masked destination and your spam folder. Follow the resend or retry instruction on the page. Keep the code private.
+
+## Schedule removal or restore a club
+
+1. As Owner, open **Settings → Remove Club** and read the removal notice.
+2. Select **Send removal code**. Enter the emailed six-digit code in the form. Select **Schedule club removal** when you intend to start the removal period.
+3. The club is hidden from everyone except the owner for 30 days. The settings show the scheduled date.
+4. To keep the club, open its pending removal screen before that date and select **Restore Club**. Check that it is active again. After the removal date, the page describes the removal as permanent.
+
+**Can I bring a club back after temporarily disabling it?** Yes. Turn off **Temporarily disable club**. If you scheduled removal instead, use **Restore Club** while the 30-day restore period is still open.

@@ -1,76 +1,43 @@
-# Game guide
+# Games in Dr.odds
 
-## Before you start
+Open **Lobby** or **Home**, choose your club, then select a game in the club lobby. The available games, formats, amounts and guest access depend on the selected club, your membership and the version of the app. A shared link takes you to a specific game or event. Sign in with the intended account and verify the club shown on the page before you join.
 
-Open games from a club’s lobby. If the club offers more than one format, choose the one you want:
+## Choose the right guide
 
-- **Single:** One standalone game.
-- **Sit-and-Go:** Register for a competition that starts once the required places or conditions are met.
-- **Tournament:** Browse events, registration, schedules and results.
+| What you want to do | Where to start | What to check first |
+|---|---|---|
+| Play one Backgammon match, find a table or play a bot | [Backgammon](backgammon.md) | Variant, match length, clock, opponent type, free or paid entry |
+| Join a Backgammon Sit & Go or scheduled competition | [Sit & Go and tournaments](tournaments.md) | Registration deadline, capacity, entry, approval, attendance |
+| Play a hand of Poker using test chips | [Poker test tables](poker.md) | Whether test tables are available in your club |
+| Join a live Roulette table | [Roulette](roulette.md) | Table variant, round timer, draft and already placed amounts |
+| Open the six-dice Slot Machine from a club banner | [Slot Machine](slot-machine.md) | Active membership, availability, fixed or variable wager |
+| Review your completed games and related activity | [Data and match history](data.md) | Correct account, club, game and period |
 
-Review the entry amount, club currency, start time and any other conditions shown for that game. Creating a table or entering a format may require a club permission. If you do not see a create button, ask the club owner whether your role can create games.
+## What Single, Sit & Go and Tournament mean
 
-## Backgammon
+- **Single** is one standalone match or hand. In Backgammon one match can include several hands. In the available Poker test flow one table runs one hand.
+- **Sit & Go** uses a set number of seats. Confirmed entries fill the seats. Some events require approval, and manual pairing can delay the first round after the seats fill.
+- **Tournament** is a scheduled competition. Read the entry deadline separately from the start time. There may be multiple rounds, a league, a knockout bracket, breaks or multiple days.
+- **Single APAC** is a repeatable Backgammon Single table: two players start a match and another waiting table opens. **APAC** on a Sit & Go can instead create another group after that event starts. The labels do not describe a Poker format.
 
-### Join a table
+## Before you confirm a paid entry
 
-1. Open Backgammon from the club’s game area.
-2. Join an available table, or create one if your role is allowed to do so.
-3. Review the match length, speed, entry conditions and amount shown on the page.
-4. Complete any approval step for a private table.
-5. Wait for the opponent and board to be ready.
+1. Check the active account, selected club, and the particular match, table, or event.
+2. Read the entry or wager, displayed currency, eligibility, payout or prize rules, and the current deadline. A stake can be collected when you create a table, take a seat, enter an event or confirm a wager, depending on the game.
+3. Check the balance used for this entry. A balance in another club or a platform diamond balance may not cover the amount shown.
+4. Wait for a confirmation or a clear status. If the result is uncertain, review the game status and wallet records before creating another entry. A draft Roulette selection, an approved Backgammon seat and a settled result are different stages.
 
-### Read the game screen
+## I cannot play or see a button
 
-![Example of a backgammon game screen with its main controls](../media/backgammon-board-en.png)
+| What you see | What to check |
+|---|---|
+| The game is missing | Confirm the club and your active membership, then ask its owner whether the game and format are available. |
+| The game appears, but **Create table** is absent | Ask a club manager to check creation permissions for the actual format. Joining a table and creating one can have different permissions. |
+| The invitation opens a sign-in page | Sign in with the intended account, then reopen the invitation. A link does not grant club membership, a confirmed seat or a fee waiver. |
+| A table or event has closed | Look for a new available table or the next registration window. Check the current status before trying to submit the old entry again. |
+| The game is reconnecting | Stay on or return to the same game and wait for its current state. Check any attendance or turn clock after reconnecting. Leaving the screen can leave the match running. |
+| Your result is recorded and the amount is pending | Check the result and wallet record again after settlement. For support, provide the game or event name and approximate time, along with the message you can see. |
 
-1. A player panel shows the active-turn marker and that player’s clocks. The marker moves to show whose turn it is.  
-2. Press **Roll Dice** on your turn. Legal destinations are highlighted after the roll.  
-3. **Resign** sends a request to give up the game. The opponent may accept or reject it.  
-4. Check each player’s move clock and time bank in the side panels; they track different kinds of remaining time.
+Related guides: [Player navigation](player.md) · [Club roles and permissions](club-team.md) · [Help and troubleshooting](help.md)
 
-### Move a checker
-
-- Select a checker to highlight legal destinations, then tap or click a highlighted point.
-- On a touch screen or with a mouse, you can also drag the checker and drop it on a highlighted point.
-- **Confirm** commits the selected moves. **Undo** is only available when the active game rules allow a selected move to be taken back.
-- Some forced moves may happen automatically. Bearing off the final checker may still require your choice.
-- A number near the board may be a **pip count**: the total distance the checkers have left to travel, not how many checkers remain.
-
-### Optional controls
-
-- **Auto Dice** rolls the dice automatically on your turn, if shown.
-- **Double** appears only when it is allowed. Read the prompt and confirm your offer; your opponent can accept or decline.
-- **Resign** sends an offer to your opponent after you confirm.
-- The top menu opens available view settings. A spectator icon may open the spectator list when the feature is enabled.
-- Voice, short messages and stickers are not present in every game. They appear only when the relevant feature is available to your account and club. Allow microphone access only when you need it and trust the page.
-
-At the end, review the result and any prize details. Confirming the result takes you back to the lobby or shows your other active games. **View analysis** is available only when analysis has been made available for that account and match.
-
-## Roulette
-
-Open Roulette from the club’s game area. Review the table information and allowed minimum or maximum before placing a wager. Choose the relevant option, review the amount and selection summary, and confirm only when it is correct. The result and settlement for that round appear when the round ends.
-
-The live-table layout and available wager options may vary between clubs and releases. A submitted wager might be locked until the round finishes, so check the amount and selections before confirming.
-
-## Slot Machine
-
-Slot Machine requires active membership in the club, the feature to be available for that club and the owner to enable play. A direct link by itself does not grant access.
-
-1. Open the Slot Machine banner in the club lobby. It may display the current jackpot.
-2. Choose a wager. If the owner has set a fixed wager, the plus and minus controls are disabled.
-3. Press **Roll Dice** and review the result.
-4. Open **Winning combinations** to read how combinations and multipliers work.
-5. **History** shows your recent games; **Winners** shows recent club winners. A shared **Pool Prize**, if enabled, is shown separately.
-
-![English example of the Slot Machine winning-combinations guide](../media/slot-guide-en.png)
-
-1. Current club jackpot.  
-2. Example winning combination.  
-3. The multiplier for that combination.
-
-**Only the first matching combination pays; multipliers are not added together.** Dice order does not matter. Results are random: a previous win or a listed multiplier does not predict the next roll.
-
-If the owner has paused play or the prize fund is not available, the game may not start. Once the owner re-enables it, reopen the page and review the allowed wager again.
-
-
+[Table chat, voice and livestreaming](game-communication.md) explains which game controls to use and how microphone and consent settings work.

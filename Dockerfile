@@ -5,6 +5,7 @@ COPY README.md docs/README.md
 COPY en/ docs/en/
 COPY fa/ docs/fa/
 COPY media/ docs/media/
+COPY knowledge/ docs/knowledge/
 RUN printf '%s\n' 'site_name: Dr.odds User Guide' 'use_directory_urls: false' > mkdocs.yml \
     && mkdocs build --strict
 
