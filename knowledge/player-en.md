@@ -308,19 +308,63 @@ If an item does not appear, check that you are using the same account, club, gam
 
 ### Backgammon game history
 
-In the club’s **Data**, open **Backgammon → Game History**. Select the variant used for the match. Where present, search the history and apply filters for result, speed, format, free games, or sort by time or amount. Clear filters if the match is missing; a different variant, club or account can have a separate history. Open a match row to see its recorded result and any review controls. You may also be able to open analysis from the result screen as soon as a match ends.
+1. Open the club’s **Data** and choose **Backgammon**, or select **Data** in the club’s Backgammon lobby. Choose the game variant at the top, then expand **Game history** if it is collapsed.
+2. Search by a player’s username, a player or match ID, or the game’s session ID. Use the arrows next to the search field to browse pages when they are available.
+3. Under **Filter**, choose **Wins** or **Losses**, or limit the list by speed. **Tournaments** includes regular tournament and Sit & Go matches. **Cash games** shows paid singles, and **Rating Games** shows singles with zero entry. Both singles filters also include the corresponding paid or free Single APAC matches. **Free** limits the list to zero-entry matches across formats.
+4. Under **Sort by**, choose **Newest**, **Oldest**, **Low Stake** or **High Stake**. If a match is missing, use **Reset**, clear your search, and confirm the variant, club and player account. The ordinary list shows completed matches with a recorded winner. A bracket match finalized without a winner may still have a review available from its own result.
+5. Select a match card to see the recorded result and any review controls. You may also be able to open the review directly from the result screen after a match.
+
+#### Read the Statistics panel in Game history
+
+| Label | How it is counted |
+|---|---|
+| **Total Games** | Each recorded match with a winner counts once. The second number is the matches you won. **WIN** is your wins divided by the total, displayed as a whole percentage. |
+| **Total Sets** | Each completed hand with a winner counts once. The second number is the hands you won. **WIN** here is the hand win percentage. An older match can lack hand totals, in which case the set values show a dash. |
+| **Total score** | Your match win rate as a decimal, rounded to at most two decimal places. Three wins from five matching records give a total score of **0.60** (shown as **0.6**) and a match win ring of **60%**. |
+| **best score** and **RANK** | The highest match win rate in the selected club and variant, and your place by match win rate across that same club and variant. Two players with exactly the same rate share a place. If two players are tied first, the next is third. |
+
+Search and game filters change your own totals and win rings. **best score** and **RANK** use the full club and variant standings. For example, a match to 5 can end **5–1** after you win three hands worth 2, 1 and 2 points and the opponent wins one hand for 1 point. That result adds one match win and three wins from four sets to your history. See [Backgammon rules and variants](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon-rules.md) for how points are earned on the board.
+
+### Read the Backgammon Leaderboard
+
+Open **Leaderboard** from the club overview or from that club’s Backgammon lobby. This club leaderboard lists players by **NR**, their club rating, in descending order. **XP** shows experience. Equal NR values share a rank, so two players can be first followed by third. The **RANK** in **Game history** uses match win rate and is calculated separately.
+
+| View | How the values are calculated |
+|---|---|
+| **Last day**, **7 days**, **30 days** | The window contains the selected number of completed days, each measured from midnight to midnight UTC. Results from the current UTC day become eligible once that day closes. Period **NR** starts at 1500 and adds the actual rating gains and losses from that window. Period **XP** adds the experience earned within the window. Choose **All games** or a variant to count activity from the selected games. |
+| **All time** | The table shows lifetime club NR and XP through its most recent completed UTC day. Choosing a variant limits the list to players with a qualifying record in that variant. Each listed player still shows the club-wide lifetime NR and XP across all variants. |
+
+For example, if you gained 22.36 NR in one match and lost 6.10 in another during the selected week, your **7 days** NR is **1516.26**. If those were two rated matches to 5 and to 3, your XP for the window is **8**. Check **Last update** in UTC when a completed match has yet to appear. Scroll for more players. If the page tells you the table has updated, select **Try again** to load the current standings.
+
+#### How a completed match changes NR and XP
+
+Each player starts in each club with **1500 NR** and **0 XP**. When a completed match with a known target has a winner, the winner gains NR and the loser loses NR. That rule applies to free games, paid singles and tournament matches with eligible results. Both players receive XP equal to the match target. A match to 5 gives each player 5 XP whether it finishes 5–0 or 5–4. A doubles decision or extra points on the final hand affect the match score. The rating calculation uses the winner, the configured target, both players’ prior ratings and each player’s prior XP. A finalized match with no winner adds no NR or XP. A legacy match with no recorded target cannot provide an NR or XP result. In cross-club play, each participant’s rating is credited to the club through which they entered.
+
+To calculate the change in NR for one rated match, use these three steps.
+
+1. Find the square root of the match target, written as `s`. Subtract the loser’s prior NR from the winner’s prior NR to get the rating gap.
+2. Compute the base change as `4 × s ÷ (1 + 10^(rating gap × s ÷ 2000))`.
+3. For each player, multiply that base change by `max(1, 5 − prior XP ÷ 100)`. Add the result to the winner’s NR and subtract it from the loser’s NR. Round each updated NR to two decimals.
+
+For two players starting at 1500 NR and 0 XP, the first rated match to 5 leaves the winner at **1522.36 NR** and the other player at **1477.64 NR**. Both have **5 XP**. Players with different prior XP can gain and lose different amounts in the same match.
 
 ### Review the board and moves
 
-1. Open a recorded match. The header and information area can show the players, match details, scoring, result, and whether the doubling cube was enabled.
+1. Open a recorded match to review it. The header and information area can show the players, match details, scoring, result, and whether the doubling cube was enabled.
 2. Open **Movements**. Choose the numbered set or game you want to replay. Expand a move row to see the dice and recorded checker move. Doubling actions can appear as **Doubles**, **Take** or **Pass** when applicable.
-3. Select a movement to replay it on the recorded board. If the board has focus, the left and right arrow keys step between moves. Use the before and after movement states to inspect the position around a decision.
+3. Select a movement to replay it on the recorded board. If the board has focus, the left and right arrow keys step between moves. Watch the position before and after the replay to see which points changed.
 4. If move analysis is available, expand the move to compare the recorded decision with candidate moves. Selecting a candidate can preview it on the board. The recorded result stays the same.
-5. **Statistics** can show **Simple** and **Expert** views. Depending on the recorded match and available analysis, these can include performance measures, move quality and cube decisions. A dash or unavailable message means a metric was not supplied. Some variants lack PR, and some older records offer replay only.
+5. **Statistics** can show **Simple** and **Expert** views. In **Expert**, look under **Overall**, **Luck**, **Checker Play** and **Cube Decisions** for the available measures. A dash or unavailable message means a metric was not supplied. Some older records offer replay only.
+
+#### Read PR, move quality and ratings
+
+- **PR** measures your decisions in the analyzed match. A lower value means fewer or smaller errors on average. Where this measure is available for **Standard**, **Nack** or **Hyper**, its value is half the absolute overall error rate shown in the review. For example, a recorded error rate of −12 gives a PR of **6**. Other variants can show their own analysis measures. Check the label before comparing results.
+- **Unmarked Unforced Moves** is the percentage of decisions with a choice of movement that were graded without a doubtful, bad or very bad mark. If 3 of 20 unforced moves were marked, the figure is **85%**. **Best Unforced Moves** counts decisions where the selected move matched the top choice in the analysis.
+- **NR** and **XP**, when shown in a match review, reflect the club rating and experience recorded after that match. The review rounds NR to a whole number. Both values can differ from the latest leaderboard.
 
 #### Analysis access and progress
 
-Detailed decision analysis can require **Game Analysis** access from **Shop**. Open the correct offer for your account or club. Purchasing access does not create a replay for a match whose board or movements were never recorded.
+Detailed decision analysis can require **Game Analysis** access from **Shop**. Open the correct offer for your account or club. When detailed analysis is available, it applies to your own decisions and can show up to four candidate moves. Purchasing access does not create a replay for a match whose board or movements were never recorded.
 
 - If you can request analysis, start it from the match or its result. The page may say it is preparing, in the queue, or being analyzed. You can visit another menu and return later.
 - If the request failed, use the retry or refresh option shown. The match record can stay available even if the latest analysis status cannot load.
@@ -348,7 +392,7 @@ A Backgammon screen that offers a video button can record the game on your devic
 |---|---|
 | **Roulette** | Personal game history shows plays, wins, and recent wager and payout amounts. Read both amounts in the selected club’s currency. A roulette table history can show recent results for that specific table. |
 | **Six Dice Fortune / Slot Machine** | The personal view can show **Recent rolls**, **Recent wins**, and your latest 10 rolls in that club. These counters summarize those recent rolls. A recent winners list is a separate view. |
-| **Leaderboard** | If offered for a game, pick a period before comparing ranks. Backgammon can show **Last day**, **7 days**, **30 days** or **All time** and a variant filter. Other games may show **Daily**, **Weekly**, **Monthly** and **All time**. Check the period and last update shown. Scroll to load more and use **Try again** if the page reports that its ranking has updated. |
+| **Leaderboard** for Roulette and Six Dice Fortune | Where offered, rows are ordered by **Win %** for the selected club and period. Roulette counts settled bets with a positive payout as wins. Six Dice Fortune counts settled rolls marked as wins. The win percentage is wins divided by settled records, and exact ties share a rank. **Daily**, **Weekly** and **Monthly** use UTC calendar periods, with weeks starting on Monday. **All time** includes lifetime records in that club. |
 
 For amounts that were charged or credited, use [Wallet and shop](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-wallet-data.md). If a recorded result and wallet amount appear inconsistent, tell support the club, game, approximate timestamp and transaction ID from the private record.
 
@@ -374,6 +418,7 @@ Open **Lobby** or **Home**, choose your club, then select a game in the club lob
 - **Single** is one standalone match or hand. In Backgammon one match can include several hands. In the available Poker test flow one table runs one hand.
 - **Sit & Go** uses a set number of seats. Confirmed entries fill the seats. Some events require approval, and manual pairing can delay the first round after the seats fill.
 - **Tournament** is a scheduled competition. Read the entry deadline separately from the start time. There may be multiple rounds, a league, a knockout bracket, breaks or multiple days.
+- [Backgammon rules by variant](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon-rules.md) covers how to play each variant. [Tournament formats and standings](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md) covers how those matches fit into an event.
 - **Single APAC** is a repeatable Backgammon Single table: two players start a match and another waiting table opens. **APAC** on a Sit & Go can instead create another group after that event starts. The labels do not describe a Poker format.
 
 ### Before you confirm a paid entry
@@ -404,6 +449,8 @@ Related guides: [Player navigation](https://github.com/dr-odds/dr-odds-user-guid
 
 Open **Lobby → your club → Backgammon**. In a club that shows its game list directly, open **Single games**, **Sit & Go** or **Tournaments** from the club lobby. This page covers a single match. For multi-player events, see [Sit & Go and tournaments](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournaments.md).
 
+Use [Backgammon rules by variant](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon-rules.md) to compare starting boards, opening dice, how hits and pins work, special rolls and the points awarded at the end of a hand.
+
 ### Find and join a Single match
 
 1. Open **Single games**. Use **Filter** if available to narrow the list by game type, length, speed or the other options displayed. Clear the filters if the list seems unexpectedly empty.
@@ -415,11 +462,15 @@ Open **Lobby → your club → Backgammon**. In a club that shows its game list 
 ### Create a Single table
 
 1. From the club’s Backgammon lobby, choose **Create table → Single Game**. The club controls which roles can create each format and which settings can be edited.
-2. Choose a name, available variant and match length. If shown, review **Doubling Cube**, **Your checker color**, **Who starts after the opening roll?** and **Touch move**. These settings affect the match you create. **Touch move** makes each played move final and can finish the turn automatically after the legal moves.
+2. Choose a name, an available variant and the match length. This is the target score, such as 5 points. The usual lengths are 1, 3, 5, 7, 9, 11, 13 and 15. If shown, review **Doubling Cube**, **Your checker color** and **Who starts after the opening roll?**
 3. Choose **Free (Rating)** or **Cash (Stake)** when the club offers a choice. A free game has no stake prize. For cash mode, review the fixed or allowed stake per player, the club currency, and the estimated winner’s payout after club fees. A cash game requires an amount above zero. If a Union table offers several participating clubs, choose who can join and read the payout estimate for each choice; the opponent’s club can affect the final amount.
 4. Choose the speed and read its action time and time bank; clubs can define different values. If available, choose public or private access, optional six-digit password, spectator rules or streaming. Keep the shared table password within the intended group.
 5. Select **Create**. In an ordinary paid Single, the creator’s stake is deducted on creation and returned if the table closes before the game starts. Use **Share link** for a private table or wait for the opponent to join. For a bot game, select an available skill level. The club owner funds the matching bot stake when a paid bot game is offered.
 6. Use **Save template** if you want to reuse settings in this club. Single Backgammon allows up to five templates. Review a saved template when applying it because availability and fees can change. Set a private password for each new game that needs one.
+
+#### Calculate a paid Single table
+
+For an ordinary same-club match with two equal stakes, add the two entries and subtract the displayed club deduction. For example, two 100-chip stakes make 200 chips. With a 10% table deduction, the winner is credited **180 chips**. That includes the winner's own 100-chip entry, so their gain is **80 chips** before any separate cashback. The doubling cube changes the match score. The table's stake and payout follow the confirmed entry terms. Use the quote shown for a Union table because each player can pay in their own club's currency.
 
 #### Single APAC
 
@@ -433,6 +484,8 @@ Use **Single APAC** only if the club has enabled it and granted you creation per
 2. **Roll Dice** is for your turn. If **Auto dice** is enabled and applicable, the dice may roll without a tap.
 3. **Resign** opens an offer for your opponent. Read the shown point value and effect before sending.
 4. **Move** is the action clock. **Bank** is a reserve of time. Read the clocks beside the players and the move timer on the board. Attendance deadlines before a tournament match are separate from these clocks.
+
+If the clock reads **10 seconds Move / 90 seconds Bank**, a 14-second turn uses 4 seconds from the bank and leaves 86. An eight-second turn uses none. Rolling the dice and moving belong to the same allowance. The remaining bank can carry into the next hand. Changing tabs or reconnecting can leave the clock running. Read the clock again after you return.
 
 #### How to move checkers
 
@@ -480,11 +533,116 @@ The numbers on the board can show **pip count**, the remaining travel distance f
 
 For setup and consent, see [Table chat, voice and livestreaming](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/game-communication.md).
 
+## Backgammon rules by variant
+
+[Full guide and images](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon-rules.md)
+
+Open **Lobby → your club → Backgammon**. The table card or **Information** shows the variant and the match length. The same variant rules apply whether the match is a Single Game, a Sit & Go pairing or part of a scheduled tournament. The club and table determine which variants and settings you can choose. See [playing at a table](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon.md) for joining, controls and clocks, and [tournament formats](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md) for advancement and standings.
+
+### Read the board and start a hand
+
+A **hand** or **set** is one game on the board. A **match** can contain several hands and ends when a player reaches or exceeds the target score, unless an earlier result ends the match. For example, in a match to 5, a player at 4 who wins a two-point hand wins the match with at least 5 points. The next tournament round uses a new match and its own starting score.
+
+Read these point numbers from the moving player's perspective. Points **1–6** are home. Point **24** is at the far end. A move such as **13 → 8** uses a 5. The board can be flipped in display settings. In Russian Backgammon, both colors move toward the same end of the physical board.
+
+| Variant on the table | Checkers per player and starting arrangement | First turn after deciding the starter | Doubling cube |
+|---|---|---|---|
+| **Standard** | 15. Two on 24, five on 13, three on 8, five on 6. | Use the two opening dice. | Available when enabled for the table. |
+| **Hyper / Hypergammon** | 3. One each on 24, 23 and 22. | Use the two opening dice. | Available when enabled for the table. |
+| **Nack / Nackgammon** | 15. Two each on 24 and 23, four on 13, three on 8, four on 6. | Use the two opening dice. | Available when enabled for the table. |
+| **Tavla** | 15 in the Standard arrangement. | The starter rolls a fresh pair. | Unavailable. |
+| **Persian** | 15 in the Standard arrangement. | Use the two opening dice. | Unavailable. |
+| **Plakoto** | 15 stacked on the player's point 24. | The starter rolls a fresh pair. | Unavailable. |
+| **Tapa** | 15 stacked on the player's point 24. | The starter rolls a fresh pair. | Unavailable. |
+| **Acey-Deucey** | All 15 start outside the board in reserve. | The starter rolls a fresh pair. | Unavailable. |
+| **Russian** | All 15 start in reserve. Both colors enter at the same end and move in the same direction. | Use the two opening dice. | Unavailable. |
+| **Dutch** | All 15 start in reserve. | The starter rolls a fresh pair. | Unavailable. |
+
+Each player rolls one die to decide who starts. Both roll again on a tie. The higher die starts by default. A table that offers the lower-die starter setting can use that instead. When opening dice are used, both values belong to the starter's first turn. If one player rolls 5 and the other rolls 3, the starter plays 5 and 3.
+
+### Make a legal turn
+
+1. **Check the dice and highlighted points.** Each die is a separate move. You can move two checkers or move one checker twice when both steps are legal. A 3 and a 5 can take a checker from 13 to 5 via 10 or 8. Each intermediate landing must be legal. A double normally gives four moves of that value.
+2. **Use the dice the board allows.** The rules require the maximum number of legal moves. If only one of two different dice can be used and either would otherwise be legal, use the higher die. For example, if only one move is possible with 2–5 and both values can make that one move, the board requires the 5. If nothing is playable, the turn passes or the board asks you to pass.
+3. **Check the landing point.** An empty point or a point with your own checkers is open. Two or more opposing checkers block a point. In hitting variants a lone opposing checker, called a **blot**, can normally be hit and sent to the middle bar. In pinning variants it stays under your checker. Some variants add restrictions described below.
+4. **Re-enter from the bar first.** If you have a checker on the bar, enter it with an available die before moving other checkers. In the usual player-relative notation a 3 enters on point 22. If both entry points are blocked, you cannot move elsewhere. The starting reserve in Acey-Deucey, Russian and Dutch is separate from the bar.
+5. **Bear off only after bringing your checkers home.** All remaining checkers must be free in your home board. A checker on the bar, in reserve or pinned prevents bearing off. An exact die removes a checker from that point. An oversized die can remove the farthest remaining checker only if none is on a higher point. With checkers on 5 and 3 but none on 6, a 6 can remove one from 5. A 4 cannot remove one from 3 while the checker on 5 remains. If you are hit during bear-off, re-enter and bring that checker home again.
+6. **Confirm the turn.** Review and select **Play Move** when offered. In **Touch move** mode completed moves are final. Special dice and forced moves can change which choices the board offers.
+
+![Illustrated Standard example showing a blocked entry at point 22 and an open entry at point 20](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/media/backgammon-dice-en.png)
+
+In this example, you roll **3–5** with one checker on the bar. Two opposing checkers block point **22**, so the **3** cannot enter there. Use **5** to enter at **20**. You can then play the remaining **3**, for example from **20 to 17** if it is open.
+
+Use the active-player ring to tell whose turn it is. Read the match score next to the players. The **pip count** is remaining travel distance. For example, two checkers on point 6 and one on point 3 contribute 15 pips. A checker on the bar contributes 25, and a borne-off checker contributes zero. Reserve and pinned checkers can still contribute to the total.
+
+### Rules that change between variants
+
+#### Standard, Hyper and Nack
+
+All three send a hit checker to the bar. Their main difference is the starting layout. Hyper has three checkers, so losing even one to the bar can change the race quickly. Nack starts with four checkers on the two farthest points, so there are more rear checkers to bring home. Use the same rules for entering, hitting and bearing off. These three variants are the ones that can offer the doubling cube.
+
+#### Tavla
+
+- When you hit inside **your own home board**, you must keep that point occupied by your color through the turn. The app locks the point for the rest of that turn. For example, if **7 → 6** hits, you cannot continue moving that checker **6 → 5** on the same turn. A hit outside your home, such as **8 → 7**, follows the ordinary continuation rules.
+- During bear-off, use a die to remove a checker if that die can legally do so. For example, if all your checkers are home and you have a checker on 4, a playable 4 must bear off rather than move another checker within home.
+- A normal win is worth 1 if the opponent bore off any checker, otherwise 2. Tavla has no three-point finish and no cube.
+
+#### Persian
+
+- A checker that hits in **its own home board** cannot subsequently land on a friendly checker in that turn. It can still continue to an empty point, hit another exposed checker or bear off when legal. For example, after **7 → 6** hits, moving that hitter **6 → 5** is legal if 5 is empty or an exposed opponent, and blocked by this rule if 5 holds a friendly checker. A different friendly checker can cover the hitter and leave first.
+- Hits outside your home follow the ordinary rules. Hits go to the bar.
+- Hand scoring follows the Standard 1, 2 or 3 outcome. Persian has no cube.
+
+#### Plakoto and Tapa
+
+- Land on an exposed opposing checker to **pin** it. It stays on the same point under your checker and cannot move. You can add friendly cover. The pinned checker is released when the last covering checker leaves. There is no bar entry for a pin.
+- Both variants normally award 1 if the opponent already bore off a checker, otherwise 2.
+- In **Plakoto** only, the **mother checker** is the last checker still on its original starting point. Pinning the opponent's mother after your own mother has left its starting point can end the hand immediately for 2 points. If your mother is still on its starting point, the pin alone does not end the hand. If both mothers are pinned, there is no immediate win from that rule. **Tapa** has no mother-checker finish.
+
+#### Acey-Deucey
+
+- Enter checkers from reserve with your dice. You may also move checkers already on the board before your entire reserve has entered. A hit checker on the bar still has priority.
+- On **1–2**, play both values if possible. Then choose a legal double, such as **4–4**, and play up to four moves of the chosen value. If you complete both original moves and all four bonus moves, you roll again. If you cannot play both 1 and 2, there is no named double. If you cannot finish the bonus, you do not get the extra roll. Other doubles follow the usual four-move rule.
+- When you bear off your last checker, your points equal the opponent's checkers not yet borne off. If the opponent has removed 6 of 15, you earn **9 points**. This can finish a match in one hand.
+
+#### Russian
+
+- Both players enter from the same end and move in the same direction. After any required bar entry, bring all your reserve checkers onto the board before moving a checker already on it.
+- After using all four moves of a rolled double, with no reserve checker left, play up to four moves of its opposite die value. The opposite is **7 minus the rolled value**. For example, **2–2** gives four 2s followed by up to four 5s. Use all eight moves to earn another roll. If the conditions for the bonus or extra roll are unmet, follow the board's next-turn prompt.
+- The winner gets **1** if the opponent has borne off any checker. If none, the winner gets **3** when the opponent still has a checker in the starting entry area, on the bar or in reserve, and **2** in other cases.
+
+#### Dutch
+
+- Start from reserve. You can move an already-entered checker while others remain in reserve. Hit checkers on the bar still enter first.
+- A checker already on the board can hit only once you have a checker in your home board or have already borne one off. For example, **8 → 7** cannot hit a blot if you still have no checker at home and none borne off. With a checker on 6 it can hit if all other rules permit. Entry from the bar or reserve follows the usual entry rule and can hit a blot.
+- The winner gets 1 if the opponent has borne off any checker, otherwise 2. There is no cube.
+
+### Calculate the result of a hand and a match
+
+| Standard, Hyper, Nack and Persian finish | What the opponent has when the winner bears off the last checker | Base points |
+|---|---|---|
+| **Single** | At least one checker already borne off. | 1 |
+| **Gammon** | No checker borne off, with none on the bar or in the winner's home. | 2 |
+| **Backgammon** | No checker borne off and at least one still on the bar or in the winner's home. | 3 |
+
+For **Standard, Hyper and Nack**, multiply the base points by the accepted cube value when the table uses the cube. An accepted cube at 2 makes a gammon worth **2 × 2 = 4**. With no cube the value is 1, so the points are the base award. Persian always uses the base award. Read the variant-specific awards above for the other six games.
+
+- **Double before rolling.** Your turn and a centered cube or a cube you own are required. The board can block an offer based on the score, the active phase or Crawford. **Take / Accept** doubles the current value, and the accepting player owns the cube for any later redouble. **Pass / Reject** ends the hand at the value **before** the offer. Declining an offer from 2 to 4 awards 2 points.
+- **Crawford in a cube-enabled match.** After either player first reaches one point short of victory, the next hand is played without doubling. In a match to 5, the hand immediately after the score becomes 4–2 is Crawford. If another hand is still needed, doubling can return. The board still checks the offerer's remaining points and cube ownership.
+- **Read a resignation before sending it.** The offer shows the awarded points or whether the whole match would end. A rejected resignation leaves play in progress. Timeouts or forfeits can end a match separately from bearing off.
+- **Track the running total.** In a match to 5, if you win a gammon at cube 1, then a single at cube 1 and another gammon at cube 1, you earned **2 + 1 + 2 = 5** across three won sets. An opponent who won one ordinary hand has 1 match point and one won set. The match score is **5–1** and the set count is **3–1**. The cube resets for a new hand.
+
+**Does scoring 5–0 instead of 5–4 improve my tournament standing?** Both are one match win. League and Swiss use tournament points and tiebreaks, while elimination brackets advance players according to match results and the format's loss limit. See [tournament tables and examples](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md).
+
+**Where do I check the recorded score or replay the dice?** Open [Data → club → Backgammon → Game History](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/data.md), choose the correct variant and open the match.
+
 ## Backgammon Sit & Go and tournaments
 
 [Full guide and images](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournaments.md)
 
 From **Lobby → your club → Backgammon**, open **Sit & Go** for events that fill seats, or **Tournaments** for scheduled competitions. Open an event card for its terms. If it came from a shared link or banner, check the host club, your active account and the event title before confirming.
+
+See [Tournament formats, brackets and standings](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md) for loss limits, knockout and league examples, how tiebreaks work and how the prize is calculated.
 
 ### Register for an event
 
@@ -503,7 +661,7 @@ From **Lobby → your club → Backgammon**, open **Sit & Go** for events that f
 ### How a Sit & Go starts
 
 - Seats count only after entries are accepted. If authorization is enabled, a request can remain pending even after you submit it. If you withdraw while that option is available before the start, or your request is rejected, the entry amount is returned.
-- A usual Sit & Go starts when its seats fill. If manual pairings are configured, **Waiting for the creator to arrange the matches** can appear after everyone is approved. A new, identical group can open if the creator enabled **APAC**.
+- A Sit & Go uses a single-elimination draw and normally starts when its seats fill. If manual pairings are configured, **Waiting for the creator to arrange the matches** can appear after everyone is approved. A new, identical group can open if the creator enabled **APAC**.
 - In each round, open the assigned table and finish loading before its attendance or auto-forfeit deadline. Follow any prompt to roll your opening die. The attendance or first-action deadline and regular move time bank are separate.
 - After a win, watch for the next opponent, countdown or an automatic transition into the next game. **Eliminated**, **Champion**, **Cancelled** and **No winner** are distinct outcomes. A Union result can appear before cross-club settlement completes.
 
@@ -546,6 +704,140 @@ If the main tournament shows a **qualifying Sit & Go**, open it and read who can
 **Why can’t I play yet after my entry succeeded?** Look for approval, preparation, manual pairing, a round start time, a break or the next tournament day. The game opens when your specific table is ready.
 
 **Can I leave and get the entry back?** Use the current event’s **Leave** or **Cancel registration** control if shown and read its terms. If the start or deadline has passed, eligibility can change. Review wallet records for any confirmed return.
+
+## Backgammon tournament formats, brackets and standings
+
+[Full guide and images](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md)
+
+Open **Lobby → your club → Backgammon → Tournaments** or **Sit & Go**, then open the event. In **Information**, read the format, Backgammon variant, match length and schedule. Use **Matches** for the draw and **Leaderboard** for the standings. For entering, paying and opening your match, see [Sit & Go and tournament participation](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournaments.md).
+
+| Term | What it counts |
+|---|---|
+| **Seat or table** | An assignment for the two opponents in one match. A bye has one player and no opponent. |
+| **Hand or set** | One game on the board. A hand can award more than one match point. |
+| **Match score** | Points won in the hands of one match, such as 5–3 in a match to 5. |
+| **Tournament round** | A wave of pairings. Each pairing has its own match score and target. |
+| **Bracket** | The route a winner or loser takes to another pairing. |
+| **Standings** | The ordered list of participants. It can show rank, wins and losses while some places are still pending. |
+
+For example, a **7–1** match win and a **7–6** match win each move one winner through a knockout pairing. In a league each earns **2 tournament points**. The match's score starts fresh at the next table. See [hand scoring and the doubling cube](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon-rules.md) and [club rating and XP](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/data.md) for the other calculations.
+
+### Choose the right event format
+
+| Format shown in Information | What happens when you lose | How the event decides the winner |
+|---|---|---|
+| **Single elimination** | Your first match loss ends your championship run. A placement match may follow. | Each winner moves up the knockout bracket until the final. |
+| **Double elimination** | Your first loss normally sends you to the elimination bracket. Your second ends your championship run. | The last remaining player wins. The grand final may require a second match. |
+| **Triple elimination** | You stay in contention through two ordinary losses. The third eliminates you from the championship. | The surviving players move through draw stages for no losses, one loss or two losses. A grand final can run more than once. |
+| **Quadruple elimination** | The fourth ordinary loss eliminates you. | The draw can retain players with up to three losses. |
+| **Quintuple elimination** | The fifth ordinary loss eliminates you. | The draw can retain players with up to four losses. |
+| **League / Round Robin** | An ordinary loss stays in your record. You normally still play the remaining scheduled rounds. | Completed results produce a ranked standings table. A full league schedules each pair once. A limited league runs the selected number of rounds. |
+| **Swiss**, if listed on an existing event | An ordinary loss stays in your record and affects later pairing and rank. | The standings after the scheduled rounds decide the result. The draw tries to pair without repeat opponents. |
+
+An ordinary **Sit & Go** uses single elimination and starts when the required seats are filled and any approval or manual draw is complete. The scheduled tournament creation form offers knockout and league choices where enabled. Swiss rules below apply when an existing event is labeled **Swiss**. A [satellite](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md#qualify-through-a-satellite) is a single-elimination Sit & Go linked to a main tournament.
+
+### Read a knockout bracket
+
+Open **Matches** and choose the stage and round when those selectors are present. Switch between **List mode** and **Bracket mode** when offered. Pan or zoom to follow the lines. **Winner of** and **Loser of** refer to results of earlier matches. A name can stay unknown until that match finishes. Bracket codes can identify the Winners bracket, an elimination bracket, the grand final or a placement group. A connected card does not tell you whether you may enter yet. Check the table status and your personal assignment.
+
+![Annotated tournament bracket with round labels, connected match cards and the view switch](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/media/tournament-bracket-en.png)
+
+#### Single elimination example with six players
+
+For an ordinary draw with a fixed roster, the bracket has the next power-of-two number of slots. Six players use **8 slots**. Two draw positions each have one player and no opponent. These are **byes**.
+
+| Stage | What the bracket holds |
+|---|---|
+| First round | Two played matches and two byes. Four players advance. |
+| Semifinals | Two played matches. The two winners advance. |
+| Final | One played match. Its winner is champion. |
+
+This example has **5 played championship matches**. A bye advances a seat without a board game or match score. The exact recipients of byes depend on the draw. Late registration or a missing player can change the card from an expected pairing to a confirmed bye.
+
+#### What changes in a multi-elimination final
+
+- **Double elimination example.** Ava arrives undefeated and Ben arrives with one loss. If Ava wins the first final, Ben has two losses and Ava wins the event. If Ben wins, both have one loss. They play a second final, which decides the champion.
+- **Triple elimination example.** Ava has no losses and Ben has two. Ava needs one win to give Ben his third loss. Ben needs three wins in this final to give Ava three losses. The app publishes additional final pairings as needed. Quadruple and quintuple elimination apply the same principle with their own loss limits.
+- **Placement after elimination.** When results or payouts require a lower place to be decided, a **Placement** stage can show additional matches. Losing a championship pairing can still leave a placement assignment. Check **My Dashboard**, **Matches** and the confirmation state of your rank. Shared placement or a missing-player decision can produce a different final rank.
+
+### Read a Round Robin league schedule
+
+In a full league with an even number of entrants, there are **players − 1** rounds. With an odd number, there are **as many rounds as players**. One player rests each round when the field is odd. Each actual pair meets once in a full league with a fixed roster.
+
+For five entrants, one automatic draw can look like this:
+
+| Round | Table 1 | Table 2 | Bye |
+|---|---|---|---|
+| 1 | B vs E | C vs D | A |
+| 2 | A vs E | B vs C | D |
+| 3 | A vs D | E vs C | B |
+| 4 | A vs C | D vs B | E |
+| 5 | A vs B | D vs E | C |
+
+There are **10 played matches**. Each player plays four and rests once. A league bye gives no win, loss, match played or points. A limited league can stop after fewer rounds. If the roster changes through accepted late registration, remaining pairings can be recalculated while completed results stay in the table. Where the authorized organizer uses **Arrange league rounds**, the selected matchups must keep every player to at most one pairing per round and avoid repeat opponents.
+
+### Follow a Swiss event
+
+Swiss is shown here for events already labeled **Swiss**. Later rounds use the current standings to order players for the draw. The draw tries to avoid previous opponents. If the active field is odd, it first looks for a lower-ranked player who has not already had a bye, when a valid pairing permits it. Pairings can repeat when a draw without repeats is unavailable.
+
+The normal round count is the smallest number of rounds for which **2 to the power of that number** reaches the starting field size, with at least one round. Six or eight starters give three rounds. Nine give four. The event can finish earlier if too few active players remain. A **Swiss bye** gives one recorded win and two tournament points, with no played match or opponent in the tiebreak.
+
+### Calculate league and Swiss standings
+
+1. Count **2 points per recorded match win** and **0 for a loss**. A Swiss bye also gives 2 points. A league bye gives 0.
+2. If points are tied, compare **Buchholz**, the sum of the recorded wins of the player's opponents from completed matches with a winner. An opponent who wins two matches contributes **2** to this sum. A bye does not add an opponent.
+3. If still tied, fewer losses comes first. If there is still a tie, the earlier position in the original draw order comes first. Some events can apply separate attendance, expulsion or placement rules before displaying final ranks.
+
+| Example Swiss finish | Wins–losses | Tournament points | Buchholz from opponents' wins |
+|---|---|---|---|
+| A | 3–0 | 6 | 5 |
+| E | 2–1 | 4 | 6 = 1 + 2 + 3 |
+| B | 2–1 | 4 | 5 = 3 + 1 + 1 |
+| G | 2–1 | 4 | 3 = 0 + 2 + 1 |
+
+A ranks first on points. E, B and G have equal points and rank by Buchholz in the order shown. In a full four-player league, if A beats B, B beats C, C beats A and all three beat D, A, B and C each have two wins, one loss and four points. They also share Buchholz **2 + 2 + 0 = 4**. Their original draw order resolves that tie. A standings screen can show only rank, wins and losses, even when it uses these extra values.
+
+In elimination events, read the bracket and any confirmed placements to understand rank. A league or Swiss standings calculator by itself will not reproduce a knockout placement.
+
+### Know when the next pairing is playable
+
+| What you see | What to do |
+|---|---|
+| **Registered** or **Awaiting approval** | Check the accepted seat, schedule and event-specific approval. A joined roster does not open the match yet. |
+| **Preparing tables** or **Waiting for draw** | Check the start, approved roster and any manual pairing. Read **My Dashboard** again when the draw completes. |
+| **Scheduled** or **Waiting** | Look for a prior match, start time, round break or next day. The table can be shown before it is playable. |
+| **Ready / Play match** | Open the assigned table and take your seat. Finish loading before the countdown ends, then follow the opening roll prompt if required. |
+| **Bye** | Check where your next match appears. A confirmed bye uses the rule for the event's format. |
+| **Finished** | Read whether you advanced, moved to another bracket, still have a placement match or completed the event. Prize settlement can follow later. |
+
+With **Together**, the next group of matches waits for the prior round and the configured break and schedule. If the last match ends at 18:42, a five-minute break means 18:47 at the earliest when a later schedule does not apply. **When ready** can open one pairing once both players' prior tables and required rest are complete and the schedule permits it, even while other pairings are playing. Round or final match lengths can differ from the default. Read the length shown on your assigned table.
+
+**Late registration** applies when offered and can end after a set time or round. An accepted late entrant starts with a first-round assignment and can have to wait for an opponent. If no opponent is found before the window closes, the event can advance that entrant without a played win or loss. Reopen **My Dashboard** to see the outcome. A confirmed bye is different from an unfinished late pairing.
+
+**Attendance** is separate from the move clock. Missing the seat or board deadline can forfeit the match even if you registered. If only one player misses it, the other can advance as the recorded winner. When both miss it, the table can finish with no winner and both can be removed from remaining play. Read the recorded decision for your event, especially in a final or a placement match.
+
+### Qualify through a satellite
+
+When **Information** shows **Satellite qualification**, open the qualifying Sit & Go first. It can have its own variant, capacity, match length and deadline. The qualification rule shows how many players advance. Qualified players receive a place in the main event under its admission conditions. Use **My Dashboard** in the main event to verify your seat after qualifying.
+
+- **Separate fees.** If the qualifying entry is 20 chips and the main entry is 100, you pay 20 to play the qualifier. If you qualify and the main event still shows **Pay now**, pay its 100 chip entry as instructed.
+- **Combined fee.** If the card shows a combined entry of 110 chips, you pay it once when joining the qualifier. A player who qualifies and has a confirmed combined entry does not pay again. Qualification and a guaranteed main-event prize are separate.
+- Some events allow eligible players to register directly under the rules shown for club eligibility or rating. Check the actual status and amount on the event card.
+
+### Work out the displayed prize
+
+Read **Buy-in**, the currency, club deduction and **Prize plan** in the event. An advertised or estimated amount can change with the number of confirmed entries until the pool is set.
+
+| Example | Calculation |
+|---|---|
+| Eight confirmed entries at 50 chips each, 10% club deduction | Gross entries **8 × 50 = 400**. Deduction **400 × 10% = 40**. Net pool **360**. |
+| Net pool of 360 with 50%, 30% and 20% for ranks 1, 2 and 3 | Rank 1 gets **180**, rank 2 **108** and rank 3 **72**, before any separate adjustments shown for the event. |
+| One rate for a rank range | If each of ranks 3 and 4 receives 10%, that range uses **20% in total**. |
+| Guaranteed pool of 400, net entries of 360 | If the event goes ahead under this guarantee, the plan pays **400**. When net entries exceed the guarantee, the event's **Distribute surplus** choice determines whether the excess is added. |
+
+When a percentage split leaves fractions smaller than the currency's smallest unit, the leftover units go to the largest fractional shares first. Equal fractional shares favor the higher rank. If the event confirms a shared place, it pools the awards for those places and divides them as evenly as the currency allows. For example, confirmed shared first and second places with awards of 30 and 10 receive **20 each**. Wait for confirmation before treating any absent player's place as shared.
+
+For a scheduled tournament that pays through eighth place, the minimum field must have at least eight players. A maximum, if set, must cover the minimum. Sit & Go uses its own seat and entry settings. For a pending prize, check the event first and then [Wallet](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-wallet-data.md). For a cancelled event, use the final status and wallet entry to confirm a refund.
 
 ## Poker test tables
 

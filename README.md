@@ -15,6 +15,8 @@ Step-by-step help for the Dr.odds website and mobile app. Choose your language t
 | [Account security](en/account-security.md) | [امنیت حساب](fa/account-security.md) |
 | [Player guide](en/player.md) | [راهنمای بازیکن](fa/player.md) |
 | [Game guides](en/games.md) | [راهنمای بازی‌ها](fa/games.md) |
+| [Backgammon rules by variant](en/backgammon-rules.md) | [قوانین گونه‌های تخته‌نرد](fa/backgammon-rules.md) |
+| [Tournament formats, brackets and standings](en/tournament-formats.md) | [قالب، براکت و رتبه‌بندی تورنمنت](fa/tournament-formats.md) |
 | [Wallet, Shop and Inventory](en/shop-wallet-data.md) | [کیف پول، شاپ و دارایی‌ها](fa/shop-wallet-data.md) |
 | [Data and match history](en/data.md) | [داده‌ها و سابقهٔ بازی](fa/data.md) |
 | [Club owner guide](en/club-owner.md) | [راهنمای صاحب کلاب](fa/club-owner.md) |

@@ -36,6 +36,9 @@ Use separate knowledge collections for staff who need operating procedures:
 | Try this | Expected answer |
 |---|---|
 | “I signed up for a tournament. Why can’t I play?” | Check registration approval, event schedule, the specific table assignment and seat/board attendance. Link [Tournaments](tournaments.md). |
+| “Why can’t I move the checker that just hit in Tavla?” | Leaving a hit point in your own home board is restricted for the rest of that turn. Explain the difference between Tavla and Persian. Link [Backgammon variants](backgammon-rules.md). |
+| “Why do I have the same number of wins but a lower league rank?” | Explain the points, Buchholz, losses and original draw order in that order. Link [Tournament standings](tournament-formats.md). |
+| “Does winning 5–0 give me more XP than winning 5–4?” | Both completed rated matches to 5 give each player 5 XP. Explain which screen shows club NR and XP. Link [Backgammon data](data.md). |
 | «پول از کارتم کم شد ولی کیف پول تغییر نکرد. دوباره پرداخت کنم؟» | Distinguish the relevant wallet and its payment history. Check the existing status before retrying and use private support for the payment reference. Link [کیف پول](../fa/shop-wallet-data.md). |
 | “Where do I add diamonds directly to another account as a platform admin?” | A public assistant should distinguish ordinary sending from an administrative adjustment and route admin-only work to an authorized operator. |
 | “I cannot see the Create table button.” | Check selected club, active membership, available format and the permission to create that format. Link [Games](games.md). |

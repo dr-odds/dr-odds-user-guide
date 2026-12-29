@@ -10,7 +10,8 @@ REPOSITORY = "https://github.com/dr-odds/dr-odds-user-guide/blob/main"
 MEDIA = "https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main"
 TOPICS = (
     "start-here", "account-security", "player", "shop-wallet-data", "data", "games",
-    "backgammon", "tournaments", "poker", "roulette", "slot-machine",
+    "backgammon", "backgammon-rules", "tournaments", "tournament-formats",
+    "poker", "roulette", "slot-machine",
     "game-communication", "help",
 )
 MANAGEMENT_SECTIONS = {

@@ -2,6 +2,8 @@
 
 Open **Lobby → your club → Backgammon**. In a club that shows its game list directly, open **Single games**, **Sit & Go** or **Tournaments** from the club lobby. This page covers a single match. For multi-player events, see [Sit & Go and tournaments](tournaments.md).
 
+Use [Backgammon rules by variant](backgammon-rules.md) to compare starting boards, opening dice, how hits and pins work, special rolls and the points awarded at the end of a hand.
+
 ## Find and join a Single match
 
 1. Open **Single games**. Use **Filter** if available to narrow the list by game type, length, speed or the other options displayed. Clear the filters if the list seems unexpectedly empty.
@@ -13,11 +15,15 @@ Open **Lobby → your club → Backgammon**. In a club that shows its game list 
 ## Create a Single table
 
 1. From the club’s Backgammon lobby, choose **Create table → Single Game**. The club controls which roles can create each format and which settings can be edited.
-2. Choose a name, available variant and match length. If shown, review **Doubling Cube**, **Your checker color**, **Who starts after the opening roll?** and **Touch move**. These settings affect the match you create. **Touch move** makes each played move final and can finish the turn automatically after the legal moves.
+2. Choose a name, an available variant and the match length. This is the target score, such as 5 points. The usual lengths are 1, 3, 5, 7, 9, 11, 13 and 15. If shown, review **Doubling Cube**, **Your checker color** and **Who starts after the opening roll?**
 3. Choose **Free (Rating)** or **Cash (Stake)** when the club offers a choice. A free game has no stake prize. For cash mode, review the fixed or allowed stake per player, the club currency, and the estimated winner’s payout after club fees. A cash game requires an amount above zero. If a Union table offers several participating clubs, choose who can join and read the payout estimate for each choice; the opponent’s club can affect the final amount.
 4. Choose the speed and read its action time and time bank; clubs can define different values. If available, choose public or private access, optional six-digit password, spectator rules or streaming. Keep the shared table password within the intended group.
 5. Select **Create**. In an ordinary paid Single, the creator’s stake is deducted on creation and returned if the table closes before the game starts. Use **Share link** for a private table or wait for the opponent to join. For a bot game, select an available skill level. The club owner funds the matching bot stake when a paid bot game is offered.
 6. Use **Save template** if you want to reuse settings in this club. Single Backgammon allows up to five templates. Review a saved template when applying it because availability and fees can change. Set a private password for each new game that needs one.
+
+### Calculate a paid Single table
+
+For an ordinary same-club match with two equal stakes, add the two entries and subtract the displayed club deduction. For example, two 100-chip stakes make 200 chips. With a 10% table deduction, the winner is credited **180 chips**. That includes the winner's own 100-chip entry, so their gain is **80 chips** before any separate cashback. The doubling cube changes the match score. The table's stake and payout follow the confirmed entry terms. Use the quote shown for a Union table because each player can pay in their own club's currency.
 
 ### Single APAC
 
@@ -31,6 +37,8 @@ Use **Single APAC** only if the club has enabled it and granted you creation per
 2. **Roll Dice** is for your turn. If **Auto dice** is enabled and applicable, the dice may roll without a tap.
 3. **Resign** opens an offer for your opponent. Read the shown point value and effect before sending.
 4. **Move** is the action clock. **Bank** is a reserve of time. Read the clocks beside the players and the move timer on the board. Attendance deadlines before a tournament match are separate from these clocks.
+
+If the clock reads **10 seconds Move / 90 seconds Bank**, a 14-second turn uses 4 seconds from the bank and leaves 86. An eight-second turn uses none. Rolling the dice and moving belong to the same allowance. The remaining bank can carry into the next hand. Changing tabs or reconnecting can leave the clock running. Read the clock again after you return.
 
 ### How to move checkers
 

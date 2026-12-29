@@ -18,6 +18,7 @@ Open **Lobby** or **Home**, choose your club, then select a game in the club lob
 - **Single** is one standalone match or hand. In Backgammon one match can include several hands. In the available Poker test flow one table runs one hand.
 - **Sit & Go** uses a set number of seats. Confirmed entries fill the seats. Some events require approval, and manual pairing can delay the first round after the seats fill.
 - **Tournament** is a scheduled competition. Read the entry deadline separately from the start time. There may be multiple rounds, a league, a knockout bracket, breaks or multiple days.
+- [Backgammon rules by variant](backgammon-rules.md) covers how to play each variant. [Tournament formats and standings](tournament-formats.md) covers how those matches fit into an event.
 - **Single APAC** is a repeatable Backgammon Single table: two players start a match and another waiting table opens. **APAC** on a Sit & Go can instead create another group after that event starts. The labels do not describe a Poker format.
 
 ## Before you confirm a paid entry

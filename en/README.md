@@ -21,7 +21,9 @@ Start with the job you want to do. Your web or mobile screen can differ with the
 |---|---|
 | Find a game, resume a match, or distinguish the formats | [Game guide](games.md) |
 | Find, join, host or play a Backgammon table | [Backgammon](backgammon.md) |
+| Check starting positions, dice, legal moves and scoring for all ten Backgammon variants | [Backgammon rules by variant](backgammon-rules.md) |
 | Register for a competition, find your table or manage a bracket | [Tournaments and Sit & Go](tournaments.md) |
+| Work out a bracket, bye, league rank, tiebreak or prize | [Tournament formats, brackets and standings](tournament-formats.md) |
 | Join a Poker test table and read its controls | [Poker](poker.md) |
 | Read a Roulette table, betting window and result | [Roulette](roulette.md) |
 | Find club Slot Machine, read combinations and view history | [Slot Machine](slot-machine.md) |

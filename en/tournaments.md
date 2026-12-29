@@ -2,6 +2,8 @@
 
 From **Lobby → your club → Backgammon**, open **Sit & Go** for events that fill seats, or **Tournaments** for scheduled competitions. Open an event card for its terms. If it came from a shared link or banner, check the host club, your active account and the event title before confirming.
 
+See [Tournament formats, brackets and standings](tournament-formats.md) for loss limits, knockout and league examples, how tiebreaks work and how the prize is calculated.
+
 ## Register for an event
 
 1. Open **Details** or **Information** and read the event name, Backgammon variant, format, match length, speed, prize rules and **Buy-in**. Where applicable, check the minimum player count, capacity, club fees and whether the club has posted a qualifying event.
@@ -19,7 +21,7 @@ From **Lobby → your club → Backgammon**, open **Sit & Go** for events that f
 ## How a Sit & Go starts
 
 - Seats count only after entries are accepted. If authorization is enabled, a request can remain pending even after you submit it. If you withdraw while that option is available before the start, or your request is rejected, the entry amount is returned.
-- A usual Sit & Go starts when its seats fill. If manual pairings are configured, **Waiting for the creator to arrange the matches** can appear after everyone is approved. A new, identical group can open if the creator enabled **APAC**.
+- A Sit & Go uses a single-elimination draw and normally starts when its seats fill. If manual pairings are configured, **Waiting for the creator to arrange the matches** can appear after everyone is approved. A new, identical group can open if the creator enabled **APAC**.
 - In each round, open the assigned table and finish loading before its attendance or auto-forfeit deadline. Follow any prompt to roll your opening die. The attendance or first-action deadline and regular move time bank are separate.
 - After a win, watch for the next opponent, countdown or an automatic transition into the next game. **Eliminated**, **Champion**, **Cancelled** and **No winner** are distinct outcomes. A Union result can appear before cross-club settlement completes.
 
