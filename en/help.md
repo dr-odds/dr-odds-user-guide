@@ -39,11 +39,11 @@
 
 ## Contact support
 
-When you are signed in, open **Menu → Support & Help → FAQ & Help**. Search or browse the FAQ. If you still need help, select **Send Us Message** to open **Contact Us**.
+When you are signed in, open **Menu → Support & Help → Contact us** to use the private form. For help using a menu or feature, open **Help** in the footer where available. It opens the assistant panel on the same screen. See [Player menus](player-menus.md).
 
 1. In **Title**, summarize the issue in up to 120 characters. For example, “Club wallet payment still pending”.
 2. In **About**, describe the screen or menu, your club name, approximate date and time with time zone, your expected result, and what actually appeared. Include the exact on-screen error if possible. The form accepts up to 4,000 characters.
-3. Choose **Send** once. After a successful submission the app can take you back to FAQ & Help. If an error appears, check your connection and whether the message was submitted before trying again.
+3. Choose **Send** once. After successful submission, the app returns you to the previous screen. If an error appears, check your connection and whether the message was submitted before trying again.
 4. For a wallet issue, the transaction ID or payment reference can help support locate the exact record. Use the private support form for these details. For a game issue, include the game, club, format and match or table reference if visible.
 
 Use information from your own account. Never share a password, verification or recovery code, payment card details, or sign-in link. Before sharing a screenshot through a support channel that accepts images, remove other people’s private information and anything unrelated to the issue. If you cannot sign in, use the support contact offered by the official site or app. For club-specific roles, join requests and permissions, the club owner can also help.

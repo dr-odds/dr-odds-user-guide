@@ -25,7 +25,7 @@ For example, a **7–1** match win and a **7–6** match win each move one winne
 | **League / Round Robin** | An ordinary loss stays in your record. You normally still play the remaining scheduled rounds. | Completed results produce a ranked standings table. A full league schedules each pair once. A limited league runs the selected number of rounds. |
 | **Swiss**, if listed on an existing event | An ordinary loss stays in your record and affects later pairing and rank. | The standings after the scheduled rounds decide the result. The draw tries to pair without repeat opponents. |
 
-An ordinary **Sit & Go** uses single elimination and starts when the required seats are filled and any approval or manual draw is complete. The scheduled tournament creation form offers knockout and league choices where enabled. Swiss rules below apply when an existing event is labeled **Swiss**. A [satellite](#qualify-through-a-satellite) is a single-elimination Sit & Go linked to a main tournament.
+An ordinary **Sit & Go** uses single elimination and starts when the required seats are filled and any approval or manual draw is complete. The base creation choices are **Single Elimination**, **Double Elimination** and **League**. Use **Triple**, **Quadruple** or **Quintuple Elimination** only where these options appear in the form or on an existing event. Swiss rules apply when an existing event is labeled **Swiss**. A [satellite](#qualify-through-a-satellite) is a single-elimination Sit & Go linked to a main tournament.
 
 ## Read a knockout bracket
 
@@ -45,7 +45,7 @@ For an ordinary draw with a fixed roster, the bracket has the next power-of-two 
 
 This example has **5 played championship matches**. A bye advances a seat without a board game or match score. The exact recipients of byes depend on the draw. Late registration or a missing player can change the card from an expected pairing to a confirmed bye.
 
-### What changes in a multi-elimination final
+### What changes in an elimination final with a loss limit
 
 - **Double elimination example.** Ava arrives undefeated and Ben arrives with one loss. If Ava wins the first final, Ben has two losses and Ava wins the event. If Ben wins, both have one loss. They play a second final, which decides the champion.
 - **Triple elimination example.** Ava has no losses and Ben has two. Ava needs one win to give Ben his third loss. Ben needs three wins in this final to give Ava three losses. The app publishes additional final pairings as needed. Quadruple and quintuple elimination apply the same principle with their own loss limits.
@@ -101,7 +101,7 @@ In elimination events, read the bracket and any confirmed placements to understa
 | **Bye** | Check where your next match appears. A confirmed bye uses the rule for the event's format. |
 | **Finished** | Read whether you advanced, moved to another bracket, still have a placement match or completed the event. Prize settlement can follow later. |
 
-With **Together**, the next group of matches waits for the prior round and the configured break and schedule. If the last match ends at 18:42, a five-minute break means 18:47 at the earliest when a later schedule does not apply. **When ready** can open one pairing once both players' prior tables and required rest are complete and the schedule permits it, even while other pairings are playing. Round or final match lengths can differ from the default. Read the length shown on your assigned table.
+The first round opens at the scheduled start. With **Together**, later rounds wait for the previous round, any break and the event schedule. If the last match finishes at 18:42 and the break is five minutes, the next round opens at 18:47 at the earliest. Where **When ready** is offered, a pair may start once both players’ preceding matches and required rest are complete, even while other pairings are still playing. The next scheduled day’s start still applies. Round or final match lengths can differ from the default. Read the length shown on your assigned table. For the actual controls, see [match lengths and timing in the setup form](event-settings.md).
 
 **Late registration** applies when offered and can end after a set time or round. An accepted late entrant starts with a first-round assignment and can have to wait for an opponent. If no opponent is found before the window closes, the event can advance that entrant without a played win or loss. Reopen **My Dashboard** to see the outcome. A confirmed bye is different from an unfinished late pairing.
 

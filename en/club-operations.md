@@ -13,6 +13,14 @@ These are club-level controls. Open the correct club and check that you have per
 
 The Club Shop can offer games, club capabilities, bot licenses, chip packages, themes and items for members. Product names, eligibility and stock vary. Some capabilities appear as club settings after purchase. A game purchase applies to one club even when the same owner runs several clubs.
 
+### Buy for this club or hand out copies at checkout
+
+**Platform Catalog** is the owner’s catalog in **Club Shop**. Expand the category and, where available, expand its smaller product group. Use the quantity controls in the product row. Opening a card shows its description, cost, purchase model and eligible preview. For chip packages, the figure next to the diamond icon is the price. The figure next to the club currency icon is the credit per package. **Club-exclusive** means that package is sold for the named club. With two 500-chip packages you receive 1,000 chips, at twice the displayed diamond price.
+
+For a member item or badge with recipient options, set the quantity, choose **Choose recipients**, search the active members and **Save recipients**. Each selection takes one copy. If you buy three copies and choose two people, the third copy goes to club stock. Eligible copies can be assigned later. When a monthly purchase is displayed, review the next renewal and the total for all copies in the product details.
+
+**Why can my shop manager see inventory but not the Platform Catalog?** A non-owner with **Club shop management** opens the club’s existing stock and its permitted price and assignment controls. Buying from the owner’s diamond balance and managing the resulting club subscriptions are Owner actions. If the goal is to buy a member item with club chips, open **Shop** in the bottom bar using the eligible player account.
+
 ## Manage club inventory and member items
 
 - Open **Club Shop → Club Shop Inventory**. Expand the stock section and open the intended item. Check available copies and which members have received them.
@@ -23,33 +31,9 @@ The Club Shop can offer games, club capabilities, bot licenses, chip packages, t
 
 **Why can’t I set this product’s resale price?** Check whether it is for club use, a badge, a capability, a game license or an item requiring setup. The inventory page explains restrictions. Where assignment is supported, you can still give copies to individual members.
 
-## Owner diamonds and club chips
+## Find the club’s financial controls
 
-- **My diamonds** is the platform account wallet. In clubs you own, this owner balance is shared. The club’s chips belong to that club and are used for its own wallet activity or eligible play.
-- In versions showing **Owner diamonds**, select an available package and use **Request purchase**. A requested package stays pending until payment is verified. Review **My purchase history** for Pending, Confirming, Paid and credited, or Cancelled. A pending entry is not spendable.
-- When owner self-adjustment is enabled, **Club Wallet → Transfer → Adjust my wallet** can increase or reduce the owner’s balance of this club’s currency. Read the action and amount before submitting. The page accepts whole units for these adjustments. Where the platform requires chip purchases for owners instead, use **Buy chips with diamonds** and review the Club Shop package for this club.
-- **Diamond Transfer** sends whole diamonds from the current account’s balance to an eligible active member of its downline, subject to permission. Open the menu, select the recipient, enter a positive whole amount and review before submitting. The transfer cannot be reversed from the form. Check success and the wallet history before sending again.
-
-## Set rules for club currency transfers
-
-Open **Club management → Exchange**. This is the settings page. The member area opens from **Wallet** or **Exchange** on the bottom bar.
-
-1. Under **Transfer permissions**, choose allowed directions. **Direct downline only** and **Direct upline only** apply to immediate relationships. **Entire downline branch** and **Entire upline branch** include the reachable people farther along that same direction in the hierarchy.
-2. **Everyone to everyone** permits transfers across branches. The form blocks ordinary transfers to yourself. Review the full combination of switches and select **Save**.
-3. In the member wallet, check whether a person appears under **Transfer**. Being able to see a direct report’s balance does not guarantee that account is eligible for the transfer. If a search is empty, check the target’s active status and the saved rules.
-4. Submit eligible transfers from the sender’s available wallet. If the recipient row and permission explicitly offer an adjustment action, follow the action and amount shown there. Use **History** to confirm the type and direction.
-
-In **History**, filter by date range, direction or person where available. Check the transaction type, From, To, date and transaction ID. If you export Excel, verify the applied filters and preserve the privacy of the balances and people in the report. Copied history from a Split Club remains visible for reference and does not count toward the current balance a second time.
-
-## Accept club wallet payments with Stripe
-
-Use **Club payment gateway** only if it is available, the capability is enabled for the club, and Stripe is approved for club use. Use the Stripe account designated to receive the club’s payments.
-
-1. Open the in-app **Stripe setup guide**. For a test environment use your Stripe sandbox. Check that the account and mode match the values you enter in Dr.odds.
-2. Enter a positive whole number in **Club currency units per USD 1**. For example, with 1,000 units per USD 1, the displayed credit for USD 1.50 is 1,500 units. Check the rate and the currency before enabling payments.
-3. Enter the Stripe API key only in the gateway field. Use the form’s automatic setup if available and save **Enable gateway**. If it cannot connect automatically, use the in-app **Set up the webhook manually** steps. Keep keys and signing secrets out of chat and screenshots.
-4. After setup, eligible members see **Wallet → Buy → Top up wallet**. The form accepts payments from USD 0.50 when the amount converts exactly at the configured rate. It shows the credit before the user chooses **Pay with Stripe**.
-5. The money appears in the wallet after payment is confirmed. For a pending payment, check **Recent wallet payments** and choose **Continue payment** if displayed. A failed or expired payment does not credit the wallet. If a payment remains unresolved, ask support to review the payment reference and intended club without sharing card data.
+Use [Club finances, payments and fees](club-finance.md) to set transfer limits and fees, connect Stripe, transfer diamonds, buy or adjust club currency, and export filtered history. The **Wallet** on the bottom bar opens the current club’s wallet. From the main lobby it opens your platform diamond wallet.
 
 ## Enable purchased games and set limits
 
@@ -63,13 +47,23 @@ Use **Club payment gateway** only if it is available, the capability is enabled 
 
 **Why can a member join games but not create one?** Check the game’s enabled types, the specific format’s allowed creation settings, the member’s role or individual permissions, and any minimum cash requirement. If a menu exists only for a version or entitlement they do not have, it cannot be enabled by a player.
 
-## Set the club fee and review the report
+### What the game settings control
 
-Open **Club management → Club fee**. Choose the applicable game. Set the default fee for each format displayed and save. The creation form for an eligible event can provide a different fee. Check the fee shown at creation before opening an event.
+| Field or section | How to use it |
+|---|---|
+| **Game name in this club** | Enter 2–80 characters. This name helps players find the game card and does not change the game’s rules. |
+| **Game card image** | Choose an image and position it inside the square. The saved crop is at most 300 KB. |
+| **Game enabled** and **Available game types** | Enable the game and check at least one available type. The ten tested Backgammon rule sets are in [Backgammon rules](backgammon-rules.md). |
+| **Opponent type** | For Backgammon, enable player vs player, player vs bot or both as offered. Choose **Bot identities** when available to set the name and round portrait for Beginner, Intermediate, Advanced and Grandmaster. Names are 1–80 characters and crops are at most 300 KB. Identity changes apply to new games. |
+| **Single-game wait time** | Enter 1–86,400 seconds. With **Keep the table open while its creator is online** active for an eligible human table, an unstarted table remains available after its wait time only while its creator remains online. |
+| **Game speed** | Configure the allowed seconds for an action and the reserve time for **Fast**, **Normal** and **Slow**. The default preset values are 8/60, 10/90 and 15/180 seconds respectively. A club can customize those values. |
+| **Settings by format** | For **Single**, **Sit & Go** and **Tournament**, keep at least one available **Free** or **Cash** mode. Set a whole per-player minimum, and set an optional maximum at or above it. Owner role checkboxes appear separately for each format. |
+| **Automatic tables (APAC)** | Configure enablement, allowed payment modes, limits and authorized creators separately. The independent Manager can be given this creation format. |
+| **Maximum stake** for other games | Enter a club-specific wager maximum when offered. A blank field leaves the club’s field unset. A slot wager has its own settings page. |
 
-If the hierarchy share section is available, choose the first eligible receiving role and review the rate for the next role. A member shares a portion of what they received. For example, 20% of a received share of 100 is 20. An individual override replaces the default for that person. Use **Use role default** to clear it. Some versions save one team share across Backgammon variants and formats. Read the share summary before saving.
+**Example.** To let an event organizer create paid Sit & Go with 50–250 chips per player, open the **Sit & Go** settings, enable **Cash** and enter 50 and 250. Grant that role the corresponding creation permission. A member can still join an eligible event even when they cannot create one. To create the specific event or table, see [all fields in the creation forms](event-settings.md). This club’s settings govern which fields, variants and limits the creator can select.
 
-In the club finance view, open **Club fee report** when available. Read your own generated fees and navigate down eligible branches. A **Personal**, **Downline**, **Visible total** or **Total on this page** value refers to the scope named next to it. Search affects the current level. Report settings may separately control fees from your own games, direct reports and deeper levels. These scopes apply to Excel exports too. The report measures recorded fees from completed games.
+**Where do I change the default fee?** Open **Club fee**, which is separate from game enablement and the stake limits above. Each format has its own fee. See [set fees and report access](club-finance.md).
 
 ## Configure Slot Machine and its prize fund
 
@@ -103,6 +97,22 @@ Open **Club backgammon bots** after purchasing bots for this club. Choose a bot 
 - For paid play, use **Allocate budget** to move club currency into the bot’s wallet. Winnings enter that wallet and the club can return available unused budget. There is no automatic refill.
 - If shown, **Club activity rate** sets the shared pace of new tables. Zero pauses creation and each bot’s waiting-table limits still apply. **Apply these settings to all bots** copies behavior, schedules and rules while keeping each name and wallet balance.
 - Pausing a bot cancels its waiting tables. Games and paid event entries already committed continue according to their rules.
+
+### Control when and how bots play
+
+| Setting | What changes when you save |
+|---|---|
+| **Play with each other** | Enables both creating and joining tables with other club bots. It starts with a one-waiting-table limit. To restrict opponents, choose specific bots on both sides. |
+| **Create tables and wait for players** | Enables bot-created tables for players and switches off joining an existing table. |
+| **Custom permissions** | Set Create, Join and the allowed opponent types yourself. An empty specific-bots list allows every eligible club bot. |
+| **Minimum create interval** and **Close waiting table after** | Enter 0–1,440 minutes for each. Zero means no additional create delay or no waiting limit respectively. **Maximum waiting tables** is 1–20. |
+| **Table stake / maximum join stake** | Sets the bot-created stake and the largest stake the bot may accept when joining. Review the bot’s budget and club payment and stake settings. |
+| **Rules at a Single table** | Choose the variant, match length from 1, 3, 5, 7, 9, 11, 13 or 15 points, and speed. Depending on the variant, choose doubling cube. Choose a preferred color and the higher or lower opening die. |
+| **Scheduled tournaments** | With registration enabled, an event must match at least one enabled rule. Use a name pattern, optional scheduled start window and maximum entry fee. The UI allows up to 20 rules and 1–20 concurrent registrations. In a name pattern, `*` matches any text and `?` matches one character. |
+| **Use the shared club rate** | Set 0–60 new tables per minute for all club bots together and **Save club rate**. Individual waiting table and timing limits still apply. |
+| **Copy or apply settings** | Copy behavior from a selected bot and review before saving, or apply the chosen bot’s behavior to all purchased bots. Bot names and balances stay individual. |
+
+A bot can join one table at a time. While enrolled in a scheduled tournament, it does not create or join new Single games. If a bot remains idle, check its **Active** setting, local weekday and hours, optional activity dates, opponent permissions, allowed variant, shared rate and available balance. For an overnight schedule from Monday 22:00 to Tuesday 02:00, select Monday as the start day.
 
 ## Watch live games with Officer
 

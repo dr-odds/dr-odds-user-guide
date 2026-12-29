@@ -40,9 +40,17 @@ Use the active-player ring to tell whose turn it is. Read the match score next t
 
 ## Rules that change between variants
 
-### Standard, Hyper and Nack
+### Standard
 
-All three send a hit checker to the bar. Their main difference is the starting layout. Hyper has three checkers, so losing even one to the bar can change the race quickly. Nack starts with four checkers on the two farthest points, so there are more rear checkers to bring home. Use the same rules for entering, hitting and bearing off. These three variants are the ones that can offer the doubling cube.
+Start with fifteen checkers across points 24, 13, 8 and 6. A lone opposing checker can be hit to the bar. For example, if point 8 has a blot, a 5 can take a checker from 13 to 8 and hit it. Return to the bar first if you are hit. Gather all your remaining checkers in points 1–6 to bear off. A win is worth 1, 2 or 3 before applying the cube, when enabled.
+
+### Hyper / Hypergammon
+
+Start with three checkers on 24, 23 and 22. Use the usual hitting, bar and bearing-off rules. For example, with 1–2 and both destinations open, you can move the checker on 24 to 23 and the checker on 22 to 20. Both checkers on 23 then share a point. With only three checkers, a hit sends one-third of your starting pieces to the bar. The Standard scoring and optional cube still apply.
+
+### Nack / Nackgammon
+
+Start with two checkers on 24 and two on 23, plus four on 13, three on 8 and four on 6. You begin with four checkers on the two farthest points. For example, if point 18 is open, move one of the two checkers on 23 to 18 with a 5. A checker remains on 23. Use Standard rules for hitting and bearing off, and Standard scoring with the optional cube.
 
 ### Tavla
 
@@ -56,11 +64,13 @@ All three send a hit checker to the bar. Their main difference is the starting l
 - Hits outside your home follow the ordinary rules. Hits go to the bar.
 - Hand scoring follows the Standard 1, 2 or 3 outcome. Persian has no cube.
 
-### Plakoto and Tapa
+### Plakoto
 
-- Land on an exposed opposing checker to **pin** it. It stays on the same point under your checker and cannot move. You can add friendly cover. The pinned checker is released when the last covering checker leaves. There is no bar entry for a pin.
-- Both variants normally award 1 if the opponent already bore off a checker, otherwise 2.
-- In **Plakoto** only, the **mother checker** is the last checker still on its original starting point. Pinning the opponent's mother after your own mother has left its starting point can end the hand immediately for 2 points. If your mother is still on its starting point, the pin alone does not end the hand. If both mothers are pinned, there is no immediate win from that rule. **Tapa** has no mother-checker finish.
+Start with fifteen checkers stacked on your point 24. Landing on a lone opposing checker **pins** it under your checker on that point. It cannot move until your last covering checker leaves. For example, if two of your checkers cover it, moving one away keeps it pinned. Your **mother checker** is the last checker still on your original point. Pinning the opponent’s mother after yours has left its starting point can end the hand immediately for 2 points. If yours is still on its starting point or both mothers are pinned, that rule does not end the hand. An ordinary win is 1 point if the opponent has borne off at least one checker and 2 otherwise.
+
+### Tapa
+
+Start with fifteen checkers stacked on your point 24. You pin and release a lone opposing checker on its point just as in Plakoto. There is no mother-checker finish. For example, a pin on the opponent’s last checker at its original point keeps that checker in place while you continue playing. The usual end is bearing off all your checkers. A normal win scores 1 if the opponent has borne off any and 2 otherwise.
 
 ### Acey-Deucey
 

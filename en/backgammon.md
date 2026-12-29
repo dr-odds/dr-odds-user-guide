@@ -14,6 +14,8 @@ Use [Backgammon rules by variant](backgammon-rules.md) to compare starting board
 
 ## Create a Single table
 
+For every field, including access, stakes and the recurring Single APAC workflow, see [Backgammon event settings](event-settings.md).
+
 1. From the club’s Backgammon lobby, choose **Create table → Single Game**. The club controls which roles can create each format and which settings can be edited.
 2. Choose a name, an available variant and the match length. This is the target score, such as 5 points. The usual lengths are 1, 3, 5, 7, 9, 11, 13 and 15. If shown, review **Doubling Cube**, **Your checker color** and **Who starts after the opening roll?**
 3. Choose **Free (Rating)** or **Cash (Stake)** when the club offers a choice. A free game has no stake prize. For cash mode, review the fixed or allowed stake per player, the club currency, and the estimated winner’s payout after club fees. A cash game requires an amount above zero. If a Union table offers several participating clubs, choose who can join and read the payout estimate for each choice; the opponent’s club can affect the final amount.
@@ -62,7 +64,19 @@ The numbers on the board can show **pip count**, the remaining travel distance f
 
 ## Display, equipment, spectators and communication
 
-- Open **Display settings** where available to change the position of your avatar, dice and home board, animation speed, automatic forced moves and whether game messages appear. These options affect your view and do not change the match score or the legality of a move.
+Open **Display settings** from the table to use these controls.
+
+| Table control | Effect |
+|---|---|
+| **Avatar side** | Moves the seats left or right. On a landscape phone, the controls can refer to the top and bottom seats. |
+| **Dice side** | Moves your dice display to the chosen side. In a spectator view, read which color the label refers to. |
+| **Home board side** | Puts your home board on the chosen side. Check the point numbers after switching. |
+| **Animation speed** | Choose 1×, 1.5× or 2×. This changes how quickly moves are shown. The match clock still follows the table rules. |
+| **Automatic forced moves** | Lets the board apply a forced move when the game allows it. Turn it off if you want to make those moves yourself. |
+| **Messages** | Shows or hides gameplay prompts in your view. |
+| **Auto Dice** | Toggles automatic rolls where allowed. Turn it off before your next eligible pre-roll turn if you want to consider doubling. |
+| **Switch to 3D board** or **Switch to 2D board** | An eligible seated player can switch with the view button where supported. The switch can be disabled during a roll, move or other open control. See [Atelier](shop-catalog.md). |
+
 - Open **My game items** to choose eligible Backgammon or Platform inventory. Use a free or owned item, or follow **Go to shop** to review compatible equipment. A board can fall back to default visuals if an appearance cannot load; wait for the current move animation to finish before changing it.
 - Use **Spectators** to see who is watching when the table allows viewing. A player may be able to **Block viewing**. A blocked spectator sees a frozen board and may choose **Request access** or leave. The player who blocked viewing controls whether to allow it again.
 - Voice, short game messages, stickers and streaming depend on the account, club, table and applicable permissions. Use the controls displayed at the table. Grant microphone permission only if you intend to use voice. If **Backgammon Coach** is available, open it and roll on your turn to see suggested moves. Review a suggestion before confirming the actual move. The coach and the post-match analysis are separate features.

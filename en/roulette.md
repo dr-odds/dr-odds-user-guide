@@ -21,6 +21,23 @@ When Roulette is available, open **Lobby → your club → Roulette**. The lobby
 4. Select **Place bets** only when you intend to submit that draft. Wait for confirmation and check the **Already placed** figure. The app can allow more selections while the round is open and limits permit. **Clear** and removal cover draft selections; accepted bets stay on the round.
 5. Once betting closes, watch the result. Your summary can show a net win, loss, break even or refund. It can separately show the total payout or that payout or refund is still being processed. Check the recorded round number and the wallet before treating an amount as settled.
 
+## Read the spots and calculate a round
+
+**European** has pockets 0 and 1–36. **American** adds a separate 00. Both versions keep 0 and 00 outside the color, odd/even, low/high, dozen and column groups. The zero area has its own supported splits and three-number bets. A European four-number zero corner covers 0–1–2–3. The American five-number basket covers 0–00–1–2–3.
+
+| Betting spot | Pockets covered | Profit for one unit when it wins |
+|---|---|---|
+| **Straight** | One pocket, including its zero if selected | 35 |
+| **Split** | Two adjacent or listed pockets | 17 |
+| **Street / Trio** | Three pockets | 11 |
+| **Corner** | Four listed pockets | 8 |
+| **American basket** | 0, 00, 1, 2 and 3 | 6 |
+| **Six line** | Six pockets on two neighboring rows | 5 |
+| **Dozen / Column** | Twelve pockets in that group | 2 |
+| **Red / Black**, **Odd / Even**, **Low / High** | Eighteen eligible numbered pockets | 1 |
+
+A winning selection pays the profit plus its wager. A losing selection pays zero. Suppose you placed 10 on red and 5 on number 17, and 17 (black) wins. Red pays zero. The straight pays **5 + 5 × 35 = 180** in total. The total wager was **15**, so the net result is **+165**. The wallet result can still read pending while the round is being confirmed.
+
 ## When something blocks submission
 
 - **Betting closed:** Wait for a new round and check the slip again. Unsubmitted selections are cleared when the round changes.

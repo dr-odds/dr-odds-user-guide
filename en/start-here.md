@@ -33,7 +33,7 @@ On a screen showing **Switch account**, open it using the dropdown beside your n
 |---|---|
 | Platform lobby | Open your clubs, search for a club, use featured banners, or create a club if permitted. |
 | Club lobby | Open that club’s games and member tools. Check the club name before using its currency or signing up for a game. |
-| Bottom navigation | Return home, read Inbox, open Wallet, browse Shop, or check Data. The destination and available shortcuts can change with your current club and role. |
+| Bottom navigation | Return home, read Inbox, open Wallet, browse Shop, check Data or open the Help assistant. The destination and available shortcuts can change with your current club and role. |
 | Three-line menu | Open personal settings or help. In a game, you may see controls for that game as well. |
 
 Swipe across the lobby’s club cards to see more. On a keyboard, use the arrow keys while the carousel is focused. Select the card to enter it. Use the back arrow in a screen to return to the prior screen. If you see a prompt about unsaved settings, choose whether to save, discard, or stay and review them.
@@ -46,6 +46,8 @@ Swipe across the lobby’s club cards to see more. On a keyboard, use the arrow 
 4. Account preferences are grouped in the three-line menu. Placement and availability vary by version.
 5. **Log out** ends the active session.
 
+See [Player menus](player-menus.md) for each menu action and its prerequisites.
+
 ## Settings and preferences
 
 | Menu | Steps and result |
@@ -57,11 +59,11 @@ Swipe across the lobby’s club cards to see more. On a keyboard, use the arrow 
 | **Theme Setting** | If your version shows this control, use it to change the available display appearance. The club or site may also set its own design. |
 | **Profile** / **Profile Setting** | Review your player name, photo or avatar, cover and club details. Open the profile settings page for additional controls if available. |
 | **Account settings** | Expand it to find **Change password** and **Delete account** where enabled. Read the screen before confirming an account change. |
-| **Support & Help** | Expand it and choose **FAQ & Help**. See [Contact support](help.md#contact-support) for the in-app contact form. |
+| **Support & Help** | Expand it and choose **Contact us** for the in-app form. Use **Help** in the footer for the assistant. |
 | **Game fairness & security** | Read the explanations for the selected game and open the verification tool offered by that page. The page explains how to check a completed result. |
 | **Log out** | Ends the active session. Use the login page if you want to sign in again. |
 
-The **Update**, **Club Promotion Rules** and **Fair Gaming** rows can appear in some versions without an enabled destination. Use **FAQ & Help** for help and **Game fairness & security** for the dedicated fairness screen.
+The **Update**, **Club Promotion Rules** and **Fair Gaming** rows can appear in some versions without an enabled destination. Use **Help** for the assistant and **Game fairness & security** for the dedicated fairness screen.
 
 ### Set up notifications on this device
 

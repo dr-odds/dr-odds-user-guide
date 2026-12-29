@@ -17,6 +17,9 @@ Step-by-step help for the Dr.odds website and mobile app. Choose your language t
 | [Game guides](en/games.md) | [راهنمای بازی‌ها](fa/games.md) |
 | [Backgammon rules by variant](en/backgammon-rules.md) | [قوانین گونه‌های تخته‌نرد](fa/backgammon-rules.md) |
 | [Tournament formats, brackets and standings](en/tournament-formats.md) | [قالب، براکت و رتبه‌بندی تورنمنت](fa/tournament-formats.md) |
+| [Single, Sit & Go and tournament settings](en/event-settings.md) | [تنظیمات سینگل، سیت‌اندگو و تورنمنت](fa/event-settings.md) |
+| [Player menus in the app and on the web](en/player-menus.md) | [منوهای بازیکن در اپ و سایت](fa/player-menus.md) |
+| [Shop products and how to use them](en/shop-catalog.md) | [محصولات شاپ و روش استفاده](fa/shop-catalog.md) |
 | [Wallet, Shop and Inventory](en/shop-wallet-data.md) | [کیف پول، شاپ و دارایی‌ها](fa/shop-wallet-data.md) |
 | [Data and match history](en/data.md) | [داده‌ها و سابقهٔ بازی](fa/data.md) |
 | [Club owner guide](en/club-owner.md) | [راهنمای صاحب کلاب](fa/club-owner.md) |
@@ -26,11 +29,12 @@ Step-by-step help for the Dr.odds website and mobile app. Choose your language t
 
 ## Knowledge source for site chat | منبع دانش چت سایت
 
-Use the language files for player support. Each includes the instructions in text and links to the full guides and their annotated screenshots. See the setup guide for source selection and sample questions.
+Download the Markdown source for the language and audience you want the assistant to cover. The three audiences are player, club team and platform admin. Each file contains the actual instructions and links to illustrated guides.
 
-برای چت عمومی سایت، فایل فارسی و انگلیسی را وارد کنید. فایل‌ها مراحل را به‌صورت متنی و همراه با پیوند راهنما و تصاویر دارند. تنظیم دامنهٔ پاسخ‌ها و سؤال‌های نمونه را در راهنمای اتصال ببینید.
+برای هر مخاطب، فایل فارسی یا انگلیسی مربوط را وارد کنید. منبع بازیکن، تیم کلاب و سوپرادمین جداست. فایل‌ها خودِ مراحل و پیوند راهنمای تصویری را دارند.
 
 - [راهنمای اتصال چت سایت](fa/chat-knowledge.md) · [Site chat setup guide](en/chat-knowledge.md)
+- [دانلود منبع دانش همهٔ نقش‌ها | Download knowledge by role](knowledge/README.md)
 - [دانلود منبع فارسی Markdown](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/knowledge/player-fa.md) · [Download English Markdown source](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/knowledge/player-en.md)
 
 ## About the examples | دربارهٔ نمونه‌ها

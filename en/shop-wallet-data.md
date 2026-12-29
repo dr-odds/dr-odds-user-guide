@@ -45,6 +45,8 @@ If an expected recipient does not appear, try their exact name, check the club a
 
 ## Buy a shop item
 
+See [Shop catalog](shop-catalog.md) for the name, effect, and place to use each product family.
+
 1. Open **Shop** from Home or within the club. Search for the item or browse the groups available to you. Equipment, analysis, sounds, passes or other features are shown only when available for the account, club or game.
 2. Open the item details. Check the description, supported game, seller, price, currency and access scope. If both a platform and a club offer exist for a product, choose the offer you intend to pay for. Items bought for one club can be usable only there.
 3. Check whether the offer is **One-time** or **Monthly**. If the screen already shows **Owned**, use the item where it is eligible. If it shows **Sold out**, the offer has no stock available.

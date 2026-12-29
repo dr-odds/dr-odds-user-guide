@@ -3,7 +3,8 @@
 Use this guide to create a club, update its profile, set up its team, and manage the club’s availability. Start in **Home**, select your club’s card, and scroll to the club management buttons. Before an edit, check the club name and your active account. Your role and access can differ across clubs.
 
 - [Club roles, invitations and moderation](club-team.md)
-- [Games, shop, balances and club fees](club-operations.md)
+- [Game settings, bots, Club Shop and Officer](club-operations.md)
+- [Club finances, transfers, payments and fees](club-finance.md)
 - [Story, pop-ups, sound, appearance, unions and Split Club](club-community.md)
 
 ![Example of club management and bottom navigation](../media/club-home-en.png)
@@ -39,7 +40,7 @@ Open **Club management → Profile**. Review available fields before you save.
 | **Club image** | Square image shown on the club card. Choose JPEG, PNG or WebP, then drag and zoom in the crop. The final image is optimized to at most 300 KB. |
 | **Header logo** | Wide mark for the header. Crop to 1090 × 332. Transparency is preserved and the final file is limited to 300 KB. **Use Dr Odds logo** resets it. |
 | **Club currency icon** | A single emoji sticker or a circular image. Position it in the crop preview. The final image is limited to 300 KB. Check how well the symbol stands out next to amounts. |
-| **Contact details** | Optional owner fields for phone, Instagram, Facebook and Twitter / X. A social handle or profile link can be used. The page explains that these details are shared with members when you join the club owners group. Enter only the club contact details you want those people to see. |
+| **Contact details** | Optional owner fields for phone, Instagram, Facebook and Twitter / X. A social handle or profile link can be used. Phone accepts up to 64 characters and each social field up to 256 characters. The page explains that these details are shared with members when you join the club owners group. Enter only the club contact details you want those people to see. |
 
 ![Annotated example of the club profile](../media/club-profile-en.png)
 
@@ -53,18 +54,37 @@ If a currency reference ratio appears in your release, read its help. It is a re
 
 ## Find the right club management menu
 
-| What you want to do | Menu and guide |
-|---|---|
-| Add a role, assign access, change who reports to whom | **Roles**, **Permissions**, **Organization**. See [Club roles and access](club-team.md). |
-| Add or invite a member, review requests, restrict a game | **Invite to Club**, **Organization → Join Requests**, **Ban Player**. See [Club roles and access](club-team.md). |
-| Buy a capability, set resale prices, issue items | **Club Shop** or [Club operations](club-operations.md). |
-| Enable games, change table rules, configure club fees | **Games**, **Club fee**, **Slot Machine**, **Club backgammon bots**, **Officer**. See [Club operations](club-operations.md). |
-| Set club currency transfer rules, send diamonds, or enable payment | **Exchange** management, **Diamond Transfer**, **Club payment gateway**. See [Club operations](club-operations.md). |
-| Edit the media or look of the club | **Club Story**, **Pop-Up Notification**, **Sound Settings**, **Appearance**, **Club themes**. See [Club community and appearance](club-community.md). |
-| Share games with another club or move a branch | **Unions**, **Split Club**. See [Club community and appearance](club-community.md). |
-| Change whether members can enter, transfer ownership, or remove a club | **Settings**. Follow the steps below. |
+The management buttons appear on the **club home** below its games or content. Open **Home** at platform level and select the right club card. If you are viewing a game lobby, use its back arrow to return to the club home. Your access, the club’s active features and the platform’s menu controls determine which rows below appear on your screen.
 
-**Why can I see a menu in one club but not another?** Check whether your membership is active, the owner assigned the relevant permission, a personal access setting replaces your role’s access, the club has the required license, and the platform makes the menu available. A permission can make a feature accessible when licensed. It does not buy the feature. Ownership does not make the club eligible for every product.
+| Club home button | What you can do there |
+|---|---|
+| **Profile** | Update the club card, header logo, currency icon and owner contact details. See [Edit the club profile](#edit-the-club-profile). |
+| **Roles** | Add, rename, order or delete a role when the role feature allows it. The independent Manager has its own section. See [Club roles](club-team.md). |
+| **Permissions** | Set menu and game creation access by role or by person. See the [permission reference](club-team.md). |
+| **Organization** | Open Member List for your scope, or manage the entire hierarchy and Join Requests with full access. See [members and requests](club-team.md). |
+| **Split Club** | Review moving a member and their branch to that member’s club, with a quote and eligibility checks. See [Split Club](club-community.md). |
+| **Invite to Club** | Copy or share your own referral. Eligible users can add members or send invitations by email. See [club invitations](club-team.md). |
+| **Club Story** | Set the story cover, publish or edit a post and choose where it appears. See [Club Story](club-community.md). |
+| **Exchange** | Set directions in which club currency can move. The bottom-bar **Wallet** is where members make permitted transfers. See [Club Exchange](club-finance.md). |
+| **Diamond Transfer** | Send diamonds from your account balance to an eligible active member. See [diamond transfers](club-finance.md). |
+| **Club payment gateway** | Connect Stripe and set the exchange rate for eligible wallet top-ups. See [club payments](club-finance.md). |
+| **Club Shop** | Purchase products for the club, set eligible resale prices, assign stock and manage subscriptions. See [club shop and stock](club-operations.md). |
+| **Club backgammon bots** | Configure purchased bot profiles, table behavior, schedules and budgets. See [bot settings](club-operations.md). |
+| **Games** | Choose enabled games and types, timing presets, opponents, access, entry modes and limits. See [club game settings](club-operations.md). |
+| **Officer** | Watch eligible live Backgammon games or manage Officer assignments as allowed. See [Officer](club-operations.md). |
+| **Slot Machine** | Set wager rules, fees, win multipliers, the banner and the prize fund. See [Slot Machine settings](club-operations.md). |
+| **Club fee** | Set the three format defaults for a supported game and, as Owner, configure who may see the report. See [club fees](club-finance.md). |
+| **Unions** | Create or join a group of clubs, share selected formats, set rates and review settlement information. See [Unions](club-community.md). |
+| **Ban Player** | Set or lift a game-specific restriction for an active member or an eligible branch. See [moderation](club-team.md). |
+| **Pop-Up Notification** | Set up an entry image, destination, display frequency or poll. See [entry pop-ups](club-community.md). |
+| **Sound Settings** | Choose club and game music or configure sound effects where available. See [sound settings](club-community.md). |
+| **Appearance** | Set the club’s background color or image. See [appearance](club-community.md). |
+| **Club themes** | Use the owner-only gallery to preview and apply a theme owned by this club. See [appearance and themes](club-community.md). |
+| **Settings** | Pause or reopen the club, transfer ownership, or schedule and restore a removal. See the steps below. |
+
+Ordinary member items are on the bottom bar. **Inbox** opens this club’s conversations, **Wallet** its club currency, **Shop** its member storefront and **Data** the club or currently selected game’s data. **Home** or **Lobby** takes you one level back, depending on where you start. Disabled items can indicate restricted member access. In the platform lobby those same shortcuts use the platform context. The diamond chip near the account header is the platform balance. See [club finances and balances](club-finance.md).
+
+**Why can I see a menu in one club but not another?** Check the right account and club first. Then check the club’s membership status, the relevant role or personal permission, the active capability and platform availability. In a single-game club, a regular player without team management access can arrive directly inside the game lobby. An independent Manager with APAC access can instead have a **Create a table** shortcut on the club home. For scheduled tournament, Sit & Go and Single table creation options, use the [game and event settings guide](event-settings.md).
 
 ## Temporarily close or reopen a club
 

@@ -5,11 +5,11 @@ Open the club’s home page and scroll to its management buttons. The controls o
 ## Publish a Club Story
 
 1. Open **Club Story** from the management buttons. To change the picture at the club entrance, choose **Story cover**, select a JPEG, PNG or WebP image up to 12 MB and save. Use **Restore default cover** if you want to return to the standard artwork.
-2. Choose **New post**. Enter the post text and add an album with 1–5 images. Each source image can be JPEG, PNG or WebP up to 12 MB. Review each crop. The app optimizes the saved images to 700 KB or less.
+2. Choose **New post**. Enter up to 5,000 characters of post text and add an album with 1–5 images. Each source image can be JPEG, PNG or WebP up to 12 MB. Review each crop. The app optimizes the saved images to 700 KB or less.
 3. Choose **Public** or **Private**. Anyone with a public post link can open it. Private posts and their images require an active club membership and sign-in. Share only material appropriate for the selected audience.
 4. If the form asks where the story appears, choose **All games** or select one or more currently active games under **Specific games**. All games includes games added later.
-5. Select **Publish** and open the story in the club. Check the image order, audience, text and game placement. A member can browse the album, like or unlike a post, and use **Share post** when available.
-6. In management, select **Edit text** to update an existing post. To remove it, select **Delete post** and review the prompt. Deleting the post removes its entire album.
+5. Select **Publish** and open the story in the club. Check the image order, audience, text and game placement. Swipe or use the image dots to browse an album. With an eligible account you can like or unlike a post, and use **Share post**. If the share menu does not open, copy the link the page provides. Use **Load more posts** to continue through the feed when shown.
+6. In management, select **Edit text** to update the caption. If you need a different album, audience or game placement, create a new post with those choices. **Delete post** asks you to confirm before removing the post and its entire album. If the post changed during editing, select **Reload post** and review it before saving.
 
 **Why does the story link ask me to log in?** A private story requires an active membership in the correct club. Sign in with the corresponding account. If you have done that, ask the club whether the post is still available.
 
@@ -20,8 +20,8 @@ Open **Club management → Pop-Up Notification**. The settings page is **Entry P
 1. Under **Add pop-up**, choose a lobby first: the club lobby or an enabled game lobby. If members go directly to the only active game, the form may disable the separate club lobby destination.
 2. Choose a JPEG, PNG or WebP image. The picture keeps its proportions and is optimized to no more than 600 KB when saved.
 3. Choose **Show once** for one display per account for that image, or **Show every time** for entry from outside the club or game. Returning from an internal page does not count as a fresh entry.
-4. Under the click action, leave the pop-up without a destination or select a valid link or a supported club menu. Where tournament actions are available, enter the tournament ID. A registration action opens the event flow where the player must confirm registration and meet its requirements. For an external link, enter a full HTTP or HTTPS address without credentials.
-5. To include a **Poll**, choose up to three answer buttons, enter text for each and select their colors. A member can submit one vote per pop-up across devices. After the first vote, the answer count and text are locked. Colors can still change. Use **Poll results** to review counts and use a new pop-up to ask a new question.
+4. Under the click action, choose no action, an external link, or a club menu such as **Club Story**, **Leaderboard** or **Tournaments**. A Backgammon club can also choose **Open tournament** or **Register for tournament**. Where tournament actions are available, enter the tournament ID. A registration action opens the event flow where the player must confirm registration and meet its requirements. For an external link, enter a full HTTP or HTTPS address without credentials.
+5. To include a **Poll**, choose up to three answer buttons, enter 1–80 characters for each and select their colors. The preview shows the button’s resulting text contrast. A member can submit one vote per pop-up across devices. After the first vote, the answer count and text are locked. Colors can still change. Use **Poll results** to review counts and use a new pop-up to ask a new question.
 6. Save the pop-up. A newly added pop-up goes at the end of its lobby group and is active. To arrange it, use the move arrows in the same group and select **Save order**. Active pop-ups are displayed top to bottom.
 7. Switch an existing pop-up on or off from the list to change visibility immediately. Open its card and save to change its image, frequency or destination. Deleting a pop-up is permanent.
 
@@ -39,6 +39,8 @@ The callouts identify the club lobby’s track (1), the expanded sound settings 
 2. Choose a playable MP3, M4A, WAV, Ogg or FLAC file up to 5 MB per track. Use **Preview audio** to check it in your browser. Try MP3 or M4A if a supported file does not play on that device.
 3. Select **Save**. Choosing or previewing audio does not publish it. If a destination has no custom track, the previous background music can keep playing as members navigate.
 4. Use **Use platform default** or **Use game default** on the relevant sound when you want to reset it. Save the reset where the page asks you to. The app respects a member’s own volume and mute preferences.
+
+Under **Game sound effects**, customize the cues that the selected game offers, such as a dice roll or checker move. Under **Sound effects**, choose **Buttons, feedback & wallet**, **Game sounds** or **Notifications & matchmaking** to adjust shared cues. Each effect accepts the same audio formats with a 300 KB limit. If a control is read-only, preview its default. Watch for **Audio saved** on the track you changed.
 
 ## Customize the club background and theme
 
@@ -60,8 +62,15 @@ With the **Club Unions** capability and the right access, open **Unions**. In th
 
 - Open the invitation in **To review**, or use the host’s link, choose the club you manage and specify its own positive whole-number rate. Review the shared settings, then accept the invitation or request membership. A request from a link needs host approval. Both clubs must satisfy the game and feature requirements.
 - In **My unions**, select the union to view the host, members, shared formats, your rate and available fee settings. Review the displayed limits before saving. If a pending or active relation already exists, open the current record instead of creating another.
-- **Financial report** displays receivables, payables and settled games when supported. Check the winner’s club, entry, fees and prize amounts. Use the shown club and period to identify the record.
+- **Financial report** shows current receivables and payables by other club and a paginated list of settled games. On the relevant row, compare the opposing club, settlement time, winner’s club, entry collected by your club, your club’s fee, local prize paid, receivable and payable.
 - A member can **Leave union**. The host can remove a member or end the union. Ending participation stops new shared games for the affected clubs. Previous game records remain. Read the confirmation for effects on current play.
+
+### Read the shared currency and fee settings
+
+- **Your club’s rate** is the number of local currency units equal to one diamond for the union. For example, if the host chooses 100 chips and another club chooses 250 units for one diamond, a 2-diamond reference is 200 host chips and 500 of the member club’s units. Enter the positive whole-number rate for your own club. Review the entry and prize shown in the game, since the settlement works with the actual contributed amounts and the union’s rates.
+- **Club fee** lets each authorized club set its own union-format percentage on the game’s **Single**, **Sit & Go** and **Tournament** rows. A new union starts at 0%. Keep each value between 0% and 100% and the combined percentages within 100% where required by the form. The union settings apply to shared games. Use [Club fee](club-finance.md) for your local game’s default.
+- **Table creation** sets host-only or all member clubs separately for each shared format. The host can change it after creation. Users in the permitted club still need the game creation grant for their account.
+- A direct invitation and a request made through a join link have different next actions. In **To review**, use **Accept request** on an invitation to your club, or **Approve membership** as host for a request from your link. Use **Awaiting reply** to review an unanswered request or cancel it when offered.
 
 **Why can my club see a union but not create its tables?** Check the union’s allowed formats, table creation setting, member status, licenses and your own club creation permission. The union’s table creation policy applies to shared play.
 
@@ -70,7 +79,7 @@ With the **Club Unions** capability and the right access, open **Unions**. In th
 The main lobby can show an **Owner Clubs** card for eligible active club owners. If access must be bought, locate **Club owners chat** in the relevant **Club Shop**.
 
 - Open **Dr Odds Club Owners** to view the group. Platform admins publish broadcast posts. Eligible owners can vote in the offered polls and react with stickers.
-- Open **Member clubs** or **Club list** to search and filter the directory. Where shown, use active players, completed games from the last 7 or 30 days, or live games to refine and sort results. The selected club can show contact details the owner has shared.
+- Open **Member clubs** or **Club list** to search by name or ID. In **Filters**, you can set minimum or maximum counts of active players, completed games, or live games. Choose the 7-day or 30-day period for completed games. Sort by name, players, games or live games and choose **Apply filters**. Open a result to see the owner’s shared contact details and union actions. Use **Clear filters** to start a new search.
 - To invite a club to collaborate, open its union action. Choose one of your eligible clubs and then the union it hosts, or create a union first. Check both club names and submit from **Unions**. Contact details are not needed for the join request.
 
 ## Move a member’s branch with Split Club

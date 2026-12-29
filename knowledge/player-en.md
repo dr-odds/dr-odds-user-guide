@@ -45,7 +45,7 @@ On a screen showing **Switch account**, open it using the dropdown beside your n
 |---|---|
 | Platform lobby | Open your clubs, search for a club, use featured banners, or create a club if permitted. |
 | Club lobby | Open that club’s games and member tools. Check the club name before using its currency or signing up for a game. |
-| Bottom navigation | Return home, read Inbox, open Wallet, browse Shop, or check Data. The destination and available shortcuts can change with your current club and role. |
+| Bottom navigation | Return home, read Inbox, open Wallet, browse Shop, check Data or open the Help assistant. The destination and available shortcuts can change with your current club and role. |
 | Three-line menu | Open personal settings or help. In a game, you may see controls for that game as well. |
 
 Swipe across the lobby’s club cards to see more. On a keyboard, use the arrow keys while the carousel is focused. Select the card to enter it. Use the back arrow in a screen to return to the prior screen. If you see a prompt about unsaved settings, choose whether to save, discard, or stay and review them.
@@ -58,6 +58,8 @@ Swipe across the lobby’s club cards to see more. On a keyboard, use the arrow 
 4. Account preferences are grouped in the three-line menu. Placement and availability vary by version.
 5. **Log out** ends the active session.
 
+See [Player menus](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/player-menus.md) for each menu action and its prerequisites.
+
 ### Settings and preferences
 
 | Menu | Steps and result |
@@ -69,11 +71,11 @@ Swipe across the lobby’s club cards to see more. On a keyboard, use the arrow 
 | **Theme Setting** | If your version shows this control, use it to change the available display appearance. The club or site may also set its own design. |
 | **Profile** / **Profile Setting** | Review your player name, photo or avatar, cover and club details. Open the profile settings page for additional controls if available. |
 | **Account settings** | Expand it to find **Change password** and **Delete account** where enabled. Read the screen before confirming an account change. |
-| **Support & Help** | Expand it and choose **FAQ & Help**. See [Contact support](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/help.md#contact-support) for the in-app contact form. |
+| **Support & Help** | Expand it and choose **Contact us** for the in-app form. Use **Help** in the footer for the assistant. |
 | **Game fairness & security** | Read the explanations for the selected game and open the verification tool offered by that page. The page explains how to check a completed result. |
 | **Log out** | Ends the active session. Use the login page if you want to sign in again. |
 
-The **Update**, **Club Promotion Rules** and **Fair Gaming** rows can appear in some versions without an enabled destination. Use **FAQ & Help** for help and **Game fairness & security** for the dedicated fairness screen.
+The **Update**, **Club Promotion Rules** and **Fair Gaming** rows can appear in some versions without an enabled destination. Use **Help** for the assistant and **Game fairness & security** for the dedicated fairness screen.
 
 #### Set up notifications on this device
 
@@ -142,6 +144,72 @@ Never send a password, reset link, email code, Authenticator setup key, QR code 
 - **Log out** ends your sign-in session. The account remains available for a later login.
 - **Remove saved account** on the login form clears that saved sign-in identifier from the list. You can still enter it again.
 - **Delete account** may open an information screen in **Account settings**. Some versions display a disabled confirmation. If you need assistance with deletion or own a club, open [support](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/help.md#contact-support) and ask how to proceed for your account and club. Read any active confirmation screen carefully before submitting.
+
+## Player menu reference for web and mobile
+
+[Full guide and images](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/player-menus.md)
+
+Use this page when you know the button name but do not know where it leads. Several buttons change their destination with the selected club. A disabled item can be visible while its screen or feature is unavailable.
+
+### Home, club and the bottom menu
+
+| Button or area | What it opens and what to check |
+|---|---|
+| **Home** | The platform lobby and its club carousel. Tap a club card to enter. On the first club screen, Home can take you back to the platform lobby. |
+| **Lobby** inside a club | The current club’s lobby. Use it to change games or check the club’s name before following a club-specific guide. |
+| **Create club** and **Search club** | Apply to create a club, or find one by name or public club ID and request to join. See [create a club](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/club-owner.md) and [join a club](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/player.md). |
+| **Featured banner** | The information, club feature or destination shown on the banner. Read the club name after a banner opens a game. |
+| **Account name and arrow** | Shows the active profile and saved accounts. Select the intended account before using a wallet, saved item, invitation or game. See [Getting started](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/start-here.md). |
+| **Inbox** | The eligible club’s system, club and friends conversations. From the platform, the app can switch into an eligible club. See [Inbox and friends](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/player.md). |
+| **Wallet** / **Exchange** | The platform diamond wallet at Home, or the selected club’s local wallet in the club. Read the coin, name and transaction history. See [Wallet](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-wallet-data.md). |
+| **Shop** | Your personal offers, with the selected club’s eligible local prices if opened inside a club. The owner’s club stock and purchasing screen is under the club’s settings. See [Shop items](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-catalog.md). |
+| **Data** | A club or game data summary, then recorded match history, leaderboard and replay where offered. See [Data](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/data.md). |
+| **Help** | Opens the help assistant panel on the current screen where available. A dimmed Help button can mean the assistant is unavailable there. Contact support from the main menu if you need individual account help. |
+| **Active games** | If shown, tap the game strip or card to return to an active match. Read the club, game and opponent first. The game may still be active while you browse another allowed screen. See [Games](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/games.md). |
+
+Club and game pages can expose **Members / Organization**, **Invite**, **Story**, **Community**, and management actions based on your role. A player normally uses [club membership and community](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/player.md). A club owner or invited team member can look up [club roles and permissions](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/club-team.md) or [club operations](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/club-operations.md).
+
+### The three-line menu and Settings
+
+| Row | What to do |
+|---|---|
+| **Language** | Choose **English** or **Persian**, then **Confirm**. Revisit the screen if you want to change it back. Read where the back arrow and sliders move when the interface direction changes. |
+| **Sounds and Vibrations** | Set **All Sound** for the app’s audio levels, or adjust **Background Music**, **Menu Sounds** and **Game Sound Effects** separately. **Mute All** sets the audio levels to zero. **Vibration** is a separate switch. Select **Confirm**. Check phone silent mode and the media volume if you still hear no sounds. |
+| **Notifications** | Use the **Mail** and **Push** columns for each supported row. Choose **My game is starting**, **Game invitations**, **Tournament reminders and updates**, or the available message, connection and membership events. **Pause all** disables the individual choices while it is on. |
+| **Profile** / **Profile Setting** | The main drawer **Profile** opens the profile itself. The Settings screen can open **Profile Setting**, which lets you change your display name, avatar and cover. |
+| **Privacy Settings** | If the row opens in your version, use it for online and last-active visibility, typing, read status, activity audience, visibility of profile fields, direct messages and blocked users. On releases where the row is disabled, follow the privacy controls shown in the relevant profile or Community screen and use support if you need help. |
+| **Account settings → Change password** | Enter the old password and the new one twice. Choose **Confirm**, then sign in with the new password. Use **Forget password?** from login if you no longer know the old one. |
+| **Account settings → Delete account** | Read the page. When **Confirm** is disabled, it does not submit a deletion request. Use **Contact us** if you want to ask support to help, especially if you own a club. |
+| **Support & Help → Contact us** | Opens the private form. Give a title and describe the issue. See [Contact support](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/help.md#contact-support). |
+| **Club Promotion Rules** and **Fair Gaming** | May appear as menu rows without an action. For playable rules use the [game guides](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/games.md). For result checks use **Game fairness & security**. |
+| **Game fairness & security** | Explains recorded result checks. Choose the available game tab to read the checks for that game. Where a match or round offers a verification control, open it from the recorded result and read its verification status. |
+| **Update** | This row can be disabled. For the installed app, check the store or release channel you used to install Dr.odds. For the site, reopen Dr.odds when no match or payment is waiting for confirmation. |
+| **Log out** | Ends the active sign-in. If you use saved accounts, check the active account before logging out. |
+
+In a game the same drawer can also show **Game Settings** or **Stream**. In Backgammon, open the table’s **Display** settings and read the options for your seat or spectator view. A **Game fairness & security** link opened during a game can start on that game’s explanation. See [Backgammon controls](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon.md) and [Game communication](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/game-communication.md).
+
+#### Notifications on this device
+
+1. Open **Menu → Notifications** and turn off **Pause all** if you want alerts.
+2. Pick a row and check **Mail** or **Push**. **Account security** is an email option in versions where push for that row is disabled. **New members and join requests** and **Low diamond balance** are club-owner rows when available.
+3. Grant device or browser permission if asked, then choose **Confirm**. If you denied it earlier, open this app’s notification permission in your phone settings or the site’s notification permission in your browser. On iPhone, use the installed app or add the site to the Home Screen when web push asks for that.
+4. If an email notice says other delivery is paused, read whether **My game is starting** remains active for each tournament or Sit & Go match. Make sure you are viewing the preferences for the account you use to play.
+5. If a push opens an event, use the current in-app status to decide whether to register, check in, take a seat or return to the lobby. An older notification can outlast the table or match it references.
+
+#### Edit your name, photo, avatar or cover
+
+1. Open **Profile** and choose its edit control, or open **Profile Setting** where offered. For your public display name, type a nonempty name up to 80 characters and select **Save**.
+2. For the cover, tap its edit control, select a JPEG, PNG or WebP image up to 5 MB, position it in the rectangular crop, then confirm.
+3. For your avatar, tap the camera control and choose a photo or an avatar. A photo uses the circular crop. In the avatar picker, preview a preset or use the part controls, then choose the avatar to save.
+4. Reopen your profile to confirm the new appearance. To see club statistics, open **My clubs** and expand the correct club. The profile can show games played, wins and win rate by game, plus Backgammon rating, experience and rank where available. Use [Data](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/data.md) for match-by-match records.
+5. To see who follows you or whom you follow, open the corresponding counter if enabled. Another person’s profile may limit its visible counters, details or club list.
+
+### Help assistant and private support
+
+1. Where **Help** is enabled in the footer, tap it to open the assistant. If it opens to an introductory screen, choose the option to ask a question.
+2. Type the menu name and what you want to do. For example, “How do I register for a Sit & Go in my club?” or “Where is the button to equip dice?” Mention whether you use web or the installed app when the steps differ.
+3. If a microphone button is offered, it depends on device permission and supported voice input. If it fails or is unavailable, use the message field to continue.
+4. For an account-specific problem such as an unknown wallet result or an account restriction, use **Menu → Support & Help → Contact us**. Enter any relevant account or payment reference only in the private support channel. [Contact support](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/help.md#contact-support)
 
 ## Player guide: clubs, profile, friends and inbox
 
@@ -266,6 +334,8 @@ If an expected recipient does not appear, try their exact name, check the club a
 
 ### Buy a shop item
 
+See [Shop catalog](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-catalog.md) for the name, effect, and place to use each product family.
+
 1. Open **Shop** from Home or within the club. Search for the item or browse the groups available to you. Equipment, analysis, sounds, passes or other features are shown only when available for the account, club or game.
 2. Open the item details. Check the description, supported game, seller, price, currency and access scope. If both a platform and a club offer exist for a product, choose the offer you intend to pay for. Items bought for one club can be usable only there.
 3. Check whether the offer is **One-time** or **Monthly**. If the screen already shows **Owned**, use the item where it is eligible. If it shows **Sold out**, the offer has no stock available.
@@ -283,6 +353,85 @@ For example, in a supported Backgammon table, open **My game items** from the ga
 3. **Go to shop**, a shortcut to purchase options.
 
 If an item does not appear, check that you are using the same account, club, game and display mode for which you acquired it. Return to the item details to verify the purchase or subscription status. Match history, replays and analysis are covered in [Data](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/data.md).
+
+## Shop catalog and how to use each product
+
+[Full guide and images](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-catalog.md)
+
+Start from **Shop** in the platform lobby for personal offers paid in diamonds. Open **your club → Shop** for personal offers in that club, including any eligible local offers paid with that club’s currency. The club settings shop is a separate purchase screen for the club owner. Use [Wallet, Shop and Inventory](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-wallet-data.md) for funding and [Club operations](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/club-operations.md) for stock and resale.
+
+### Read a product card before you pay
+
+1. Use **Search items** with the product name or shelf, such as **Gold**, **Boards**, **Coach** or **Communication**. Scroll a shelf sideways to see more cards. Shop launched from a Backgammon match focuses on items for the current 2D or 3D view.
+2. Open the card to read what it changes and who can use it. For a card with two prices, read **Choose a payment currency**. The diamond price and the local price are separate purchase buttons for the same item. A personal diamond purchase can be used across eligible clubs. A club-currency purchase is scoped to the selling club. Both require an eligible game and account.
+3. Check **One-time** or **Monthly**, the currency, seller and price. Use **Claim** for an eligible free item, **Buy** for a one-time item, or **Subscribe** for a monthly offer. The button submits a purchase for one copy. **Sold out** means that seller currently has no stock. If one seller is sold out, the other may still be available.
+4. Wait for confirmation. An existing purchase marked **Processing** needs time to resolve. Open the same product details and check ownership before trying again. If the relevant wallet was debited and the item is still missing, use [Contact us](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/help.md#contact-support).
+5. Use **My collection** if offered to see held copies or use **My game items** inside the supported game to equip a compatible item. A product may already be available through a club-wide feature grant. Check the relevant game control before buying personal access.
+
+![Annotated example of the same item offered in diamonds and in club currency](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/media/shop-payment-options.png)
+
+1. The product name and artwork identify the item.
+2. The one-time or monthly label describes how it is sold.
+3. The platform offer shows diamonds and describes access across eligible clubs.
+4. The local offer names the club scope and uses the club’s currency. Prices in this example are sample values.
+
+#### Monthly access
+
+Open the same product in Shop using the account and club where you subscribed. **Renews on** is the end of the current period and the scheduled renewal date when automatic renewal is on. **Cancel renewal** stops future renewal. Access remains through the date shown under **Available until**. Club-assigned access can use the club’s billing or assignment terms. Use the item’s actual status to distinguish an assignment, a subscription and permanent ownership. Buying a subscription from one seller does not give a second subscription from the other seller.
+
+### Backgammon 2D boards, checkers and dice
+
+Each named family can have separate **Board**, **Checkers** and **Dice** cards. Read the item title. A board purchase equips the board and its associated colors, where included in the design. A checker purchase changes both players’ checker colors in your view. A dice purchase changes how the dice look. Owning one piece does not give you the others. Products grouped as a **Set** in your game inventory can apply several compatible pieces together.
+
+| Name to search | What you are choosing |
+|---|---|
+| **Default Backgammon Board / Checkers / Dice** | The standard Onyx look included for eligible Backgammon members. Select the individual defaults to restore each part. |
+| **Walnut** | Warm wood, cream and dark brown. |
+| **Emerald** | Deep green with mint and gold accents. |
+| **Ruby** | Burgundy and rose accents. |
+| **Gold** | Bronze or black surfaces with gold and champagne accents. |
+| **Web Hero** | The board, checkers and dice used for the Web Hero look. Read the individual card. |
+| **Nebula Blue** | Galaxy artwork, icy blue and sapphire. |
+| **Persian Monabbat** | Carved walnut with Iranian floral patterns and turquoise inlays. |
+| **Golden Dragon** | Walnut, gold and black with dragon artwork and antique-gold trim. |
+| **Royal Samoyed** | Coordinated Royal Samoyed board, checkers and dice, if listed in your catalog. |
+
+To equip one, open a compatible Backgammon game, then **My game items → Boards, Checkers or Dice**. Select the card and close the panel to see it on the board. This changes how the game appears to you. The roll values, rules and odds are governed by the game.
+
+### Backgammon 3D and sound
+
+**3D Atelier — Walnut** unlocks the 3D display in eligible Backgammon games. Check that 3D is supported on your device, use the table’s **Switch to 3D board** button, then open **My game items**. The base display includes the Atelier board, Classic checkers, Ivory dice, Leather table, Studio light and an empty charm slot. Separate upgrades can appear after you own Atelier for the current club context.
+
+| Upgrade | What it changes |
+|---|---|
+| **Atelier — Obsidian board** | Board design in the 3D scene |
+| **Atelier — Sculpted brass checkers** | 3D checker design |
+| **Atelier — Midnight dice** | 3D dice design |
+| **Atelier — Marble table** | Surface under the board |
+| **Atelier — Candlelight** | Scene lighting |
+| **Atelier — Brass bear** | A decorative charm |
+
+Use **Switch to 2D board** if the 3D board cannot load. You can still play the same match. **Default Backgammon Dice Sound** and **Default Backgammon Checker Sound** are separate inventory groups. Look for **Preview sound** in the shop or select the corresponding sound in **My game items**. The **Game Sound Effects** volume can mute them. Sound selection applies to compatible 2D and 3D gameplay.
+
+### Backgammon assistants and communication
+
+| Product | What you get and where to use it |
+|---|---|
+| **Backgammon Analysis** | Review supported completed matches in **Data → Backgammon → Game History → match → Analysis**. See [Data](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/data.md) for match and access conditions. |
+| **Backgammon Coach** | In a supported Standard, Nack or Hyper game against an eligible bot, open **Coach** and roll on your turn. Up to three legal suggestions may appear. Tap a suggestion to preview its moves, then confirm your turn yourself. It is a personal feature for an eligible seat, with no suggestions while spectating or against a human. |
+| **Backgammon Grandmaster** | Adds **Intermediate**, **Advanced** and **Grandmaster** choices for your supported Single games against a bot. Choose the strength when setting up the game. The choice is yours for that match and does not upgrade a club’s roster of bots. |
+| **In-game Chat** | Lets you send text messages to an opponent in supported games. Each message can contain up to 100 characters. The game’s Chat panel is separate from Inbox. |
+| **In-game Stickers** | Lets you send sticker reactions from the game’s communication controls. Text and sticker access are separate offers. |
+| **In-game Voice** | Lets you start or participate in supported voice communication using your microphone. Your opponent can listen and mute playback without buying the feature. A club-wide Voice license can give its members access. This product is for communication during games. |
+| **In-game Streaming** | Gives a personal path to **Stream** in supported games. You still need the streaming account and its connection or access settings. See [Game communication](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/game-communication.md). |
+
+### Shop questions
+
+**I bought the right item but cannot find it in the current game.** Confirm the account, club, subscription status and game. A 2D board is selected in 2D. Atelier scene parts require 3D Atelier with compatible access. Sound categories are separate from dice and checker artwork. Use the relevant [game screen or inventory](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-wallet-data.md#use-owned-equipment-in-a-game).
+
+**Can I spend my club chips on another club’s item?** The local offer uses the wallet of the club that sells it. Check the club name and currency under the purchase button.
+
+**Why does a feature still show a disabled control after purchase?** Check the feature’s separate requirements. Examples include a finished compatible match for Analysis, an eligible bot and a supported variant for Coach, device permission for the microphone, and owner activation for club games.
 
 ## Data: game history, leaderboards and match analysis
 
@@ -461,6 +610,8 @@ Use [Backgammon rules by variant](https://github.com/dr-odds/dr-odds-user-guide/
 
 ### Create a Single table
 
+For every field, including access, stakes and the recurring Single APAC workflow, see [Backgammon event settings](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/event-settings.md).
+
 1. From the club’s Backgammon lobby, choose **Create table → Single Game**. The club controls which roles can create each format and which settings can be edited.
 2. Choose a name, an available variant and the match length. This is the target score, such as 5 points. The usual lengths are 1, 3, 5, 7, 9, 11, 13 and 15. If shown, review **Doubling Cube**, **Your checker color** and **Who starts after the opening roll?**
 3. Choose **Free (Rating)** or **Cash (Stake)** when the club offers a choice. A free game has no stake prize. For cash mode, review the fixed or allowed stake per player, the club currency, and the estimated winner’s payout after club fees. A cash game requires an amount above zero. If a Union table offers several participating clubs, choose who can join and read the payout estimate for each choice; the opponent’s club can affect the final amount.
@@ -509,7 +660,19 @@ The numbers on the board can show **pip count**, the remaining travel distance f
 
 ### Display, equipment, spectators and communication
 
-- Open **Display settings** where available to change the position of your avatar, dice and home board, animation speed, automatic forced moves and whether game messages appear. These options affect your view and do not change the match score or the legality of a move.
+Open **Display settings** from the table to use these controls.
+
+| Table control | Effect |
+|---|---|
+| **Avatar side** | Moves the seats left or right. On a landscape phone, the controls can refer to the top and bottom seats. |
+| **Dice side** | Moves your dice display to the chosen side. In a spectator view, read which color the label refers to. |
+| **Home board side** | Puts your home board on the chosen side. Check the point numbers after switching. |
+| **Animation speed** | Choose 1×, 1.5× or 2×. This changes how quickly moves are shown. The match clock still follows the table rules. |
+| **Automatic forced moves** | Lets the board apply a forced move when the game allows it. Turn it off if you want to make those moves yourself. |
+| **Messages** | Shows or hides gameplay prompts in your view. |
+| **Auto Dice** | Toggles automatic rolls where allowed. Turn it off before your next eligible pre-roll turn if you want to consider doubling. |
+| **Switch to 3D board** or **Switch to 2D board** | An eligible seated player can switch with the view button where supported. The switch can be disabled during a roll, move or other open control. See [Atelier](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-catalog.md). |
+
 - Open **My game items** to choose eligible Backgammon or Platform inventory. Use a free or owned item, or follow **Go to shop** to review compatible equipment. A board can fall back to default visuals if an appearance cannot load; wait for the current move animation to finish before changing it.
 - Use **Spectators** to see who is watching when the table allows viewing. A player may be able to **Block viewing**. A blocked spectator sees a frozen board and may choose **Request access** or leave. The player who blocked viewing controls whether to allow it again.
 - Voice, short game messages, stickers and streaming depend on the account, club, table and applicable permissions. Use the controls displayed at the table. Grant microphone permission only if you intend to use voice. If **Backgammon Coach** is available, open it and roll on your turn to see suggested moves. Review a suggestion before confirming the actual move. The coach and the post-match analysis are separate features.
@@ -577,9 +740,17 @@ Use the active-player ring to tell whose turn it is. Read the match score next t
 
 ### Rules that change between variants
 
-#### Standard, Hyper and Nack
+#### Standard
 
-All three send a hit checker to the bar. Their main difference is the starting layout. Hyper has three checkers, so losing even one to the bar can change the race quickly. Nack starts with four checkers on the two farthest points, so there are more rear checkers to bring home. Use the same rules for entering, hitting and bearing off. These three variants are the ones that can offer the doubling cube.
+Start with fifteen checkers across points 24, 13, 8 and 6. A lone opposing checker can be hit to the bar. For example, if point 8 has a blot, a 5 can take a checker from 13 to 8 and hit it. Return to the bar first if you are hit. Gather all your remaining checkers in points 1–6 to bear off. A win is worth 1, 2 or 3 before applying the cube, when enabled.
+
+#### Hyper / Hypergammon
+
+Start with three checkers on 24, 23 and 22. Use the usual hitting, bar and bearing-off rules. For example, with 1–2 and both destinations open, you can move the checker on 24 to 23 and the checker on 22 to 20. Both checkers on 23 then share a point. With only three checkers, a hit sends one-third of your starting pieces to the bar. The Standard scoring and optional cube still apply.
+
+#### Nack / Nackgammon
+
+Start with two checkers on 24 and two on 23, plus four on 13, three on 8 and four on 6. You begin with four checkers on the two farthest points. For example, if point 18 is open, move one of the two checkers on 23 to 18 with a 5. A checker remains on 23. Use Standard rules for hitting and bearing off, and Standard scoring with the optional cube.
 
 #### Tavla
 
@@ -593,11 +764,13 @@ All three send a hit checker to the bar. Their main difference is the starting l
 - Hits outside your home follow the ordinary rules. Hits go to the bar.
 - Hand scoring follows the Standard 1, 2 or 3 outcome. Persian has no cube.
 
-#### Plakoto and Tapa
+#### Plakoto
 
-- Land on an exposed opposing checker to **pin** it. It stays on the same point under your checker and cannot move. You can add friendly cover. The pinned checker is released when the last covering checker leaves. There is no bar entry for a pin.
-- Both variants normally award 1 if the opponent already bore off a checker, otherwise 2.
-- In **Plakoto** only, the **mother checker** is the last checker still on its original starting point. Pinning the opponent's mother after your own mother has left its starting point can end the hand immediately for 2 points. If your mother is still on its starting point, the pin alone does not end the hand. If both mothers are pinned, there is no immediate win from that rule. **Tapa** has no mother-checker finish.
+Start with fifteen checkers stacked on your point 24. Landing on a lone opposing checker **pins** it under your checker on that point. It cannot move until your last covering checker leaves. For example, if two of your checkers cover it, moving one away keeps it pinned. Your **mother checker** is the last checker still on your original point. Pinning the opponent’s mother after yours has left its starting point can end the hand immediately for 2 points. If yours is still on its starting point or both mothers are pinned, that rule does not end the hand. An ordinary win is 1 point if the opponent has borne off at least one checker and 2 otherwise.
+
+#### Tapa
+
+Start with fifteen checkers stacked on your point 24. You pin and release a lone opposing checker on its point just as in Plakoto. There is no mother-checker finish. For example, a pin on the opponent’s last checker at its original point keeps that checker in place while you continue playing. The usual end is bearing off all your checkers. A normal win scores 1 if the opponent has borne off any and 2 otherwise.
 
 #### Acey-Deucey
 
@@ -647,7 +820,7 @@ See [Tournament formats, brackets and standings](https://github.com/dr-odds/dr-o
 ### Register for an event
 
 1. Open **Details** or **Information** and read the event name, Backgammon variant, format, match length, speed, prize rules and **Buy-in**. Where applicable, check the minimum player count, capacity, club fees and whether the club has posted a qualifying event.
-2. Check the registration deadline separately from the start time. In a scheduled event with a preparation interval, registration can close before the first match opens. During **Preparing tables**, wait for the start time. Late registration is available only on events that offer it, within the shown time or round limit. Check the event itself for the current window.
+2. Check **Registration closes** and **Matches start** on the event. A modern event can start preparing tables one minute before play while regular entry remains open until the scheduled start. An event with an earlier registration cutoff closes regular entry at the time on its card. If the page shows **Preparing tables**, wait for your table to become available. Late registration is available only on events that offer it, within the shown time or round limit. Check the event itself for the current window.
 3. If prompted, enter the event’s six-digit password. Choose **Register**, review the displayed amount and select **Confirm** if a confirmation appears. A banner, invitation or visit to the information tab does not complete registration.
 4. Check that you are **Registered** or that your name appears among **Joined players**. If you see **Awaiting approval**, the seat is still pending. When leaving is offered, use **Leave** or **Cancel registration** and read the confirmation and refund message.
 5. Reopen the event before the start. Read **Next match** or **My Dashboard** and open **Play match** when available. A registration confirmation alone does not confirm attendance.
@@ -734,7 +907,7 @@ For example, a **7–1** match win and a **7–6** match win each move one winne
 | **League / Round Robin** | An ordinary loss stays in your record. You normally still play the remaining scheduled rounds. | Completed results produce a ranked standings table. A full league schedules each pair once. A limited league runs the selected number of rounds. |
 | **Swiss**, if listed on an existing event | An ordinary loss stays in your record and affects later pairing and rank. | The standings after the scheduled rounds decide the result. The draw tries to pair without repeat opponents. |
 
-An ordinary **Sit & Go** uses single elimination and starts when the required seats are filled and any approval or manual draw is complete. The scheduled tournament creation form offers knockout and league choices where enabled. Swiss rules below apply when an existing event is labeled **Swiss**. A [satellite](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md#qualify-through-a-satellite) is a single-elimination Sit & Go linked to a main tournament.
+An ordinary **Sit & Go** uses single elimination and starts when the required seats are filled and any approval or manual draw is complete. The base creation choices are **Single Elimination**, **Double Elimination** and **League**. Use **Triple**, **Quadruple** or **Quintuple Elimination** only where these options appear in the form or on an existing event. Swiss rules apply when an existing event is labeled **Swiss**. A [satellite](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md#qualify-through-a-satellite) is a single-elimination Sit & Go linked to a main tournament.
 
 ### Read a knockout bracket
 
@@ -754,7 +927,7 @@ For an ordinary draw with a fixed roster, the bracket has the next power-of-two 
 
 This example has **5 played championship matches**. A bye advances a seat without a board game or match score. The exact recipients of byes depend on the draw. Late registration or a missing player can change the card from an expected pairing to a confirmed bye.
 
-#### What changes in a multi-elimination final
+#### What changes in an elimination final with a loss limit
 
 - **Double elimination example.** Ava arrives undefeated and Ben arrives with one loss. If Ava wins the first final, Ben has two losses and Ava wins the event. If Ben wins, both have one loss. They play a second final, which decides the champion.
 - **Triple elimination example.** Ava has no losses and Ben has two. Ava needs one win to give Ben his third loss. Ben needs three wins in this final to give Ava three losses. The app publishes additional final pairings as needed. Quadruple and quintuple elimination apply the same principle with their own loss limits.
@@ -810,7 +983,7 @@ In elimination events, read the bracket and any confirmed placements to understa
 | **Bye** | Check where your next match appears. A confirmed bye uses the rule for the event's format. |
 | **Finished** | Read whether you advanced, moved to another bracket, still have a placement match or completed the event. Prize settlement can follow later. |
 
-With **Together**, the next group of matches waits for the prior round and the configured break and schedule. If the last match ends at 18:42, a five-minute break means 18:47 at the earliest when a later schedule does not apply. **When ready** can open one pairing once both players' prior tables and required rest are complete and the schedule permits it, even while other pairings are playing. Round or final match lengths can differ from the default. Read the length shown on your assigned table.
+The first round opens at the scheduled start. With **Together**, later rounds wait for the previous round, any break and the event schedule. If the last match finishes at 18:42 and the break is five minutes, the next round opens at 18:47 at the earliest. Where **When ready** is offered, a pair may start once both players’ preceding matches and required rest are complete, even while other pairings are still playing. The next scheduled day’s start still applies. Round or final match lengths can differ from the default. Read the length shown on your assigned table. For the actual controls, see [match lengths and timing in the setup form](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/event-settings.md).
 
 **Late registration** applies when offered and can end after a set time or round. An accepted late entrant starts with a first-round assignment and can have to wait for an opponent. If no opponent is found before the window closes, the event can advance that entrant without a played win or loss. Reopen **My Dashboard** to see the outcome. A confirmed bye is different from an unfinished late pairing.
 
@@ -839,6 +1012,159 @@ When a percentage split leaves fractions smaller than the currency's smallest un
 
 For a scheduled tournament that pays through eighth place, the minimum field must have at least eight players. A maximum, if set, must cover the minimum. Sit & Go uses its own seat and entry settings. For a pending prize, check the event first and then [Wallet](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/shop-wallet-data.md). For a cancelled event, use the final status and wallet entry to confirm a refund.
 
+## Set up a Backgammon Single, Sit & Go or tournament
+
+[Full guide and images](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/event-settings.md)
+
+Open **Home / Lobby → your club → Backgammon → Create table**. Choose **Single Game**, **Sit & Go** or **Tournament** along the top. The Backgammon lobby may also show a creation button in the corresponding tab. Only the formats your account can create appear. To join an existing event, use [registration and attendance](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournaments.md). To understand what happens after a result, use [formats and standings](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md).
+
+### Who can create and manage games?
+
+| Action | Who can do it |
+|---|---|
+| Open an existing table or register for an event | An eligible player whose membership, audience, game access and balance meet that table’s terms. |
+| Create a regular Single, a Single APAC, a Sit & Go or a tournament | The club owner or a member whose role is authorized for that specific format. Access to one format gives no automatic access to the others. |
+| Change which members can create each format | The club owner, under **Game settings → Backgammon** in the club. |
+| Edit a scheduled tournament before play | Its creator or the host club owner, while **Edit tournament** is available. |
+| Cancel a scheduled tournament | Its creator before or during play, or the host club owner before the start when authorized. Open the host club’s event and use **Cancel tournament** when shown. |
+| Remove or expel a tournament player | Its creator. **Remove** applies to eligible registrations before the cutoff. **Expel** applies to eligible players during a running scheduled tournament. |
+| Edit a waiting Sit & Go or review requests | Its creator, the host club owner or a manager above its creator in that club’s reporting chain. Manual first-round pairing is the creator’s action. |
+| Change platform launch availability, game-type availability or running prices | A super admin in **Platform Games**. Club game settings determine which platform-available types and creation options members actually see. |
+
+If **Create table** or a format is missing, check the current account, the host club and the permissions for that format. A bot-only Backgammon setup offers Single play. Sit & Go, scheduled tournaments and Single APAC require human opponents. Game restrictions, an unavailable game or a missing club license can also block creation.
+
+### Settings shared by the three formats
+
+| Setting | What to choose |
+|---|---|
+| **Title / Sit & Go name** and **Description** | Choose a name people can identify in the lobby. Titles can be up to 80 characters for Single and up to 120 for the two events. Description is optional and can be up to 1,000 characters. The form can suggest the name. |
+| **Table type** | Choose one of the club’s enabled Backgammon variants. Each has its own opening, movement and scoring rules. See [all ten rulesets](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon-rules.md). |
+| **Match Length** | Choose the target score of each match: 1, 3, 5, 7, 9, 11, 13 or 15. A 5-point match can take several hands. The number of matches in an event comes from its format and field. |
+| **Doubling Cube** | Turn the cube on or off where the chosen variant permits it. The form fixes it off for variants that do not support the cube. In a one-point match, there is no usable cube offer. Standard, Hyper and Nack support the cube where the match score permits it. |
+| **Action Time** | Pick **Slow**, **Normal** or **Fast**. Read the seconds per action and time bank next to the presets because the club owner can set the actual times. The default choice on a fresh form is Slow for Single and Sit & Go and Normal for tournaments, subject to available club settings and any restored draft. |
+| **Game mode** | Use **Free (Rating)** for zero entry or **Cash (Stake)** for a paid entry. If the club permits only one mode, the switch can be absent. Cash requires a positive amount within the format’s displayed limits. A positive minimum allows only cash entry. Matching minimum and maximum values set a fixed stake, which the form fills in and locks. Amounts are in the displayed club currency. |
+
+### Create or join a Single table
+
+1. Select **Single Game**, fill the shared settings and choose **Opponent**. With **Player**, your table waits for another member. With **Bot**, the match opens against the selected computer opponent if the club supports it. In a club with a fixed opponent policy, the form can lock the choice or omit it.
+2. In **Skill level**, select an enabled bot difficulty such as **Beginner**, **Intermediate**, **Advanced** or **Grandmaster**. The club’s available levels can differ. For a paid bot game, the player’s entry comes from the player’s balance and the matching bot stake is funded by the club owner. If the match cannot start, check the refund notice and wallet record.
+3. Set **Your checker color** to **Black**, **White** or **Random**. In **Who starts after the opening roll?**, pick **Higher die** or **Lower die** if offered. The variant still determines whether play uses the opening dice or a fresh roll. Read [how to start each variant](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/backgammon-rules.md).
+4. For a match with another player, use **Private Game** when you want to share the invitation directly. The password is optional. If supplied, it must contain exactly six digits. Share the link with the intended player. An eligible recipient can open it, read the terms and request to join. Three incorrect passwords can close an ordinary private Single table.
+5. For a paid game, **Stack · per player** is the amount each player contributes. On an ordinary paid Single, the creator’s stake is reserved when they create the table. If the table closes before the match starts, check that the refund reached the same wallet. Where the form shows **Within this club** and Union club options, choose at least one eligible audience and review the estimates in the relevant club currency.
+6. Press **Create**. For an open human table, return to **Single tables** and watch the waiting card. For a private table, copy or share the invitation and watch the request on the invitation page or the waiting card. For a bot game, wait for the board to open.
+
+#### Use the waiting card and approve an opponent
+
+An ordinary human Single can show a waiting card after **Create**. This is sometimes called the matchmaker. It shows the match length, variant, speed, stake and time left for a player to join. The waiting window comes from club settings. **Join** sends a request when the table uses creator approval. The creator chooses **Accept** or **Decline** on the opponent card. A declined or withdrawn request does not start the match. A pending applicant can use the cancellation option until the request is accepted. The creator can use **Stop** while their table is still waiting. If the match has already begun, use **Resume** to return to it. A **Watch** action appears on live tables that allow spectators.
+
+For a same-club example, two stakes of 50 make a pool of 100. With a 10% Rake and no fixed deduction, the winner receives 90. A Union preview can show a range because the opponent’s club and its conversion and Rake affect the final payout. Read the confirmation in your club currency before entering.
+
+#### Set up a recurring Single APAC table
+
+1. In the **Single Game** form, enable **APAC (Automatic production)** if your club has granted access. If you can only create APAC, the form already uses that mode.
+2. Choose the variant, opening rule, match length, speed, the **first player’s checker color**, allowed clubs and the entry. Single APAC uses a public table for two human players. Choose the audience from clubs eligible for that variant.
+3. **Create** opens the first empty table. The creator has no seat or entry charge until they join like anyone else. Two players join directly. The first can cancel while waiting and get their entry back. When play begins, another empty table opens using the same settings.
+4. The creator or host club owner can **Stop** the waiting cycle. A live match from that cycle is separate from the next waiting table and can be resumed from the relevant game card.
+
+![Single APAC example with markers on the stake, club audience and Create button](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/media/single-apac-settings-en.png)
+
+1. Check the **Stack · per player**. The example has an entry of 75 per person.
+2. Select the clubs allowed to join. Each payout preview uses the club shown on that row.
+3. Select **Create** to publish the first waiting table.
+
+### Create and manage a Sit & Go
+
+A Sit & Go fills a fixed number of seats, then runs a single-elimination competition. Its settings apply across rounds. Creating the event itself leaves the creator’s seat empty. To play, use its own registration button.
+
+| Setting | What it changes |
+|---|---|
+| **Player capacity** | Choose a whole number from 2 to 128. The default on a fresh form is 4. Only approved entries count if registration approval is on. With two seats there is only one possible pairing, so the form fixes seeding to automatic. |
+| **Pin to the top** | Raises the event in the Sit & Go list where pinned events are shown. Registration and payment still happen separately. |
+| **Private Game / Password** | Use the invitation link to share a private event. A six-digit password can be supplied, or left empty. A manager can use the invitation field in **Information** on a waiting private event. When editing, the current password is kept until you enter a replacement or choose **Remove password**. |
+| **Clubs that can see and join this game** | Keep the host club, add eligible Union clubs, or choose only eligible partner clubs if the form allows it. Select at least one. Availability can differ by variant. Players enter using the amount and club wallet shown on their own registration screen. |
+| **Entry per player** | Each registrant pays this amount when they join. For four confirmed players paying 50 each and a 10% Rake, the pool is 200, the deduction is 20 and the final winner prize preview is 180. Read the event’s final result and wallet if settlement is pending. |
+| **Club fee / Rake** | Leave blank to use the current club default. Enter a whole percentage from 0 to 100 to set this event’s rate, including `0` for no Rake. This is the entry deduction and affects the prize preview. |
+| **Registration Authorization** | When on, select **Information → Registration requests → Approve** or **Reject** for each pending entry. Rejected or eligible withdrawn requests are refunded. Approval may be the step that fills the final seat and starts or unlocks the draw. |
+| **Player seeding** | **Random** draws pairings automatically. **Ranked by ELO** pairs the highest against the lowest and uses a draw for ties or unrated players. **Manual** lets the creator make first-round pairings once all seats are filled and, where required, approved. |
+| **Auto-Forfeit Timer** | Choose 5, 10 or 15 minutes. It applies to loading the match in each round, including the final. Players should join and complete any starting prompt before their displayed deadline. The move timer and time bank are separate. |
+| **APAC (Automatic production)** | On by default on a fresh form. When this group fills and actually starts, another group with the same settings opens. For a one-off group, turn the switch off before creating it. |
+
+Press **Create Sit & Go**, find the new card and check **Information**. If it uses manual seeding, the creator opens **Arrange matches** after all seats are confirmed. Select two players for each first-round match and use **Bye — no opponent** where eligible. Every player must appear once. Review the count and press **Confirm & start**. If the roster changes during pairing, reload the list and review the draw before you confirm again.
+
+Use **Edit Sit & Go** while the group is waiting. Saving changes refunds the registered entries and reopens registration with the new terms after refunds. **Delete Sit & Go** refunds the waiting entries and ends that group, including its automatic recreation. The next-player handoff and the start of a new group are different events. Confirm the correct card before editing or deleting.
+
+![Waiting Sit & Go with Registering status and the edit and delete controls](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/media/sit-and-go-management-en.png)
+
+1. Confirm that the group still shows **Registering**.
+2. Open **Information** as a manager for **Edit Sit & Go** or **Delete Sit & Go** when available.
+
+#### Save settings as a template
+
+In the Single or Sit & Go form, set up a valid game and select **Save template**. Give it a name, then select it under **Your templates** next time. The form supports up to five templates per format in the same club and account. A template can fill fields such as variant, speed and entry. Review those values before using **Create**, particularly after the club changes its limits or available variants. Enter a private password again when needed. Saving the template does not open a table or charge an entry.
+
+### Create a scheduled tournament
+
+1. In **Tournament**, fill the title, description and shared game settings. Choose a future **Start time** using the calendar and time controls. The form uses the device’s local time zone. In a modern event, tables begin preparing one minute before the start and regular registration can still remain open until play starts. If the form instead shows **Close registration this many minutes before the start**, enter a whole number from 5 to 60 and make sure the resulting deadline is in the future. The default for that setup is five minutes. Use the deadline in **Information** for any existing event.
+2. Under **Total Buy-in**, enter the amount paid by **each** player. Then check **Club fee**, which older versions label **Rake**. As with Sit & Go, leave it empty for the club default, enter `0` for zero Rake or enter another whole rate from 0 to 100. The estimate uses maximum capacity when set and minimum players otherwise. The final pool depends on confirmed entries and the chosen prize plan.
+3. Set **Prizes** and the **Player count** range. The minimum must be at least two and cover the highest prize-paying rank. The maximum can be the same as or greater than that minimum. A blank maximum means unlimited. If the field is below the minimum at the scheduled start, the event can be cancelled and the entries returned.
+4. Select **Tournament type**. The base choices are **Single Elimination**, **Double Elimination** and **League**. Where enabled, the form also offers **Triple**, **Quadruple** and **Quintuple Elimination**. Read the selected format and loss limit before you publish. Swiss applies to existing cards labeled **Swiss**. Refer to [all event formats](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md) for those cards. The regular elimination draw is random. **League** provides its own schedule and pairing controls.
+5. Check **Round settings**, which can include **Match length by stage**, plus **Multi-Day Tournament**, **Late registration**, **Break between rounds**, **Show history after finish**, **Auto-Forfeit Timer** and **Satellite qualification** if needed. Review the options below before choosing **Create**. **Save draft** keeps unfinished values for the account and club in the current browser session. Check the new event in **Information** after creating it.
+
+#### Choose league rounds and pairings
+
+- Turn on **Everyone plays everyone once** for the full league. With an even field of six players, the schedule has five rounds. With five players, there are five rounds, with one player resting per round.
+- Turn it off and set **Number of rounds** to a positive whole number to run a shorter league. The actual schedule cannot have more rounds than a complete league for the field. The same pair does not repeat.
+- Under **Round pairing**, choose **Random**, **Ranked by ELO** or **Manual**. Ranked ordering uses higher-versus-lower ELO in the initial schedule. When manual pairing is selected, the creator uses **Arrange league rounds** when the roster is ready, adjusts every round, then presses **Confirm schedule & start**. Each player appears once in each round, as a player or resting. An opponent pair and an odd-field rest cannot repeat. The on-screen warning identifies invalid schedules.
+
+#### Set match lengths and timing
+
+| Setting | How to configure it |
+|---|---|
+| **Round settings → Match length by stage** | Start with the default match target. For eligible elimination formats, turn on **Different length for the final**. This applies to every championship final match, including a reset. **Add round rule** to set a specific bracket and round. That rule takes precedence over the final length, then the default fills other rounds. Choose 1, 3, 5, 7, 9, 11, 13 or 15 points. One rule is allowed per bracket and positive round number. The placement rule applies to that round in each placement bracket. |
+| **Round settings → Round starts** | Where offered, choose **Together** to wait for the previous round or **When ready** to let a pair open its table once its prior matches, rest and scheduled day allow it. You can override the mode for an individual eligible round. Round one always has its scheduled start time. Each further grand final match counts as its own round for overrides. |
+| **Multi-Day Tournament** | Turn it on and choose **Add day**. Enter how many rounds apply to the first and intermediate days and select a later start date and time for each added day. The last day runs **Until finish**. Choose a positive round count and keep dates in ascending order. |
+| **Late registration** | Turn on, choose **Minutes** after the start or **Rounds** through which entry is available, and enter a positive limit. For example, with 10 minutes after an 18:00 start, the late-entry window reaches 18:10 if the event is still accepting entries. On a form that closes regular registration 5–60 minutes early and finalizes the first draw before the start, this switch is disabled. Read the live status and seat rules. A late entrant can enter round one and wait for an opponent if the event offers that path. |
+| **Break between rounds** | Enter a whole number of minutes. `0` gives no scheduled break. The chosen round-start rule determines whose preceding matches must finish. The next day’s scheduled start still applies. |
+| **Show history after finish** | Enter how many minutes the completed tournament remains visible in the lobby. `0` hides its completed card immediately. Players can still check their own recorded results in [Data and match history](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/data.md). |
+| **Auto-Forfeit Timer** | Choose 5, 10 or 15 minutes where the form shows this control. It is the deadline for joining and loading assigned tournament matches, separate from per-action time. |
+
+#### Configure prizes and estimate what players receive
+
+1. Under **Prizes**, leave **Guaranteed Prize** off to use percentages of the net entry pool. Add rows by rank or range. For example, enter `1` at 50% and `2–3` at 25% per player. The distribution is 50% + 25% + 25% = 100%. Rank numbers must be positive whole numbers and ranges may not overlap. Use **Allocated** and **Remaining** to check the total.
+2. To promise fixed prizes, turn on **Guaranteed Prize** and enter the **Guaranteed prize total**. Add a fixed amount per rank or per player in a rank range. For example, with a guarantee of 1,000, enter 600 for `1` and 200 each for `2–3`. The guaranteed total is reserved from the club at creation. Make sure the club wallet can cover it.
+3. Use **Distribute surplus to winners** if you want net entries above the guarantee to be awarded. Fill the extra **Surplus** percentages, again counting each person in a range, and make them total 100%. If the switch is off, any net entry pool above the guarantee goes to the club. Check [worked examples and ties](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/tournament-formats.md#work-out-the-displayed-prize).
+
+![Guaranteed prize example with markers on the total, the rank row and the allocation totals](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/media/tournament-prize-settings-en.png)
+
+1. The example reserves a guaranteed total of 1,000.
+2. Its rank range `1–20` pays 50 and includes 5% of any distributed surplus **per player**.
+3. The allocation shows `20 × 50 = 1,000` and `20 × 5% = 100%`.
+
+#### Offer satellite qualification
+
+1. Open **Satellite qualification** on the main event. In **Qualifying Sit & Go settings**, choose the Backgammon variant, capacity, match length, action time, cube setting, attendance deadline and automatic seeding where shown. Choose **First place** or **First and second** for the number advancing. Advancing two players requires a qualifier with at least three seats.
+2. In **Direct entry**, select **Qualification for all**, **Selected players** or **Minimum ELO**. For **Selected players**, search and add at least one club member. For **Minimum ELO**, set the cutoff. The player’s current rating is checked at entry and an unrated player goes through qualification.
+3. In **Entry payments**, choose **Separate fees** (a qualifying entry first, then the main entry after advancing) or **Combined fee** (one qualifying-and-main charge upfront). Players admitted directly pay the main entry. A combined-fee player who advances has no second charge. Review **Total paid per player** for direct entry, elimination and advancement. Qualifiers award a place in the main event and the qualifying entries contribute to its pool.
+4. After creation, review the main event details. Players who advance under separate fees use **Pay now** by the shown deadline when payment is required. Players who have a confirmed place follow the main event start and attendance instructions.
+
+#### Edit or cancel a tournament
+
+1. Open **Information → Edit tournament** while the event is editable. Changes such as the name, description, schedule or history visibility can preserve paid registrations. When the form asks what to do with the entries, select **Keep existing registrations** or **Remove all players and refund their entry fees**. Changes to playing rules, admission terms or prizes can require the refund option and a fresh registration under the new terms. Review the edit result and share the correct event card with participants.
+2. Open **Information → Cancel tournament** if offered. Older versions can call it **Delete tournament**. If a reason field appears, it is optional. Review the confirmation before proceeding. The creator can cancel a running scheduled tournament while permitted. That ends its active matches and refunds registered entries. A club owner who did not create the event can cancel before the start when the button is available. Eligible cash entries and a reserved guaranteed prize return according to the cancellation confirmation. An active satellite can prevent changes or cancellation.
+3. In **Information → Joined players**, use **Remove** beside an eligible registration if you created the event and the removal window is open. The confirmation returns any paid entry in full. During play, **Expel** can instead appear for an eligible player of a running scheduled tournament. Confirm the named player. They lose any match in progress, keep their recorded rank and receive no prize or refund. The opponent sees a recorded win where applicable.
+4. After an edit, removal or cancellation, check **Information**, the event status and wallet activity. Wait for any refund status to clear before assuming a balance is available.
+
+### Troubleshoot creation and settings
+
+| What happened? | Check this first |
+|---|---|
+| Only one format, no bot level or no game mode switch | The displayed choices follow the club’s opponent policy, allowed variants, roles and payment modes. Ask the owner to check the intended format in **Game settings**. |
+| The stake is invalid or the table will not open | Check the club wallet, currency, the minimum and maximum, and whether the club can fund the game. An insufficient club diamond balance can block launches even when the player can pay the entry. |
+| A Sit & Go looks full and still waits | Check approved seats and whether its creator must arrange matches. The creator setting up the event is separate from joining. |
+| A tournament prize plan will not save | Make all ranges positive and non-overlapping, total each percentage distribution to 100%, and set the minimum to include the highest paid rank. If guaranteed, review the exact total and the club’s reserve balance. |
+| Someone cannot find the private event or join from another club | Share the original invitation and ask them to open it using the eligible account. Check the audience, password, advertised amount and current status. |
+| Edited event registrations disappeared | Check the edit result and wallet. Changing tournament terms can create a replacement event. Editing a waiting Sit & Go can reopen registrations after refunding the original entries. |
+
 ## Poker test tables
 
 [Full guide and images](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/poker.md)
@@ -858,6 +1184,18 @@ Use **Lobby → your club → Poker** when the club offers Poker testing. If the
 - **Pot** is the total being played for. A seat can show its stack, chips already committed this round, the dealer marker, and **Folded**, **All in** or **In hand**. A player’s stack and the pot serve different purposes.
 - Wait for **Your turn**. A spectator or other player may see the action moving without access to the betting controls.
 
+### How the three Poker variants work
+
+| Test table | Cards and hand selection | Betting |
+|---|---|---|
+| **Texas Hold’em** | Two private cards for each player. Five community cards arrive as a three-card flop, one turn and one river. Use the best five cards from all seven available. A player can use zero, one or two private cards. | No-limit. The allowed maximum can be the player’s remaining eligible stack. Small and big blinds start the hand. |
+| **Omaha** | Four private cards for each player, with the same community-card stages. At showdown, use **exactly two private cards and exactly three community cards**. For example, four hearts on the board and just one heart in your hand do not make a flush. | Pot-limit. The maximum raise depends on the current pot and call amount as well as your remaining chips. Read the maximum in the action control. |
+| **Seven-card Stud** | Start with two hidden cards and one exposed card. Subsequent streets normally add three face-up cards and a final face-down card to each remaining player. Use the best five of seven. In a crowded hand with too few cards for individual rivers, the last street can use one shared card. | Fixed-limit. The ante and the displayed **Bring in** start the hand. Later actions use the available fixed bet amounts. |
+
+The test creation form shows the variant and seat count. Hold’em and Omaha can offer 2–10 seats and Stud 2–8. Read the displayed starting stack and stakes. The test form does not let you freely set live stake amounts.
+
+Hand ranks from highest to lowest are straight flush (including royal flush), four of a kind, full house, flush, straight, three of a kind, two pair, one pair and high card. The result compares the best eligible five cards. Equal hands can split the pot.
+
 ### Choose your action
 
 | Action when available | What it does |
@@ -874,6 +1212,8 @@ Read the current minimum and maximum in the amount control. If you see **Sending
 ### Read the result and play again
 
 When the hand ends, **Hand result** can show a winner, a split pot, main and side pots, a hand rank, and uncalled chips returned. A side pot can have a different eligible winner from the main pot. Use **Back to tables** to return. The test flow ends the table after one hand. Create or join a new available Single table to play another hand.
+
+For example, A commits 20 and B and C commit 50 each. The main pot is 20 × 3 = 60 and all three can win it. The side pot is (50 − 20) × 2 = 60 and only B or C can win it. If A has the best hand and B beats C, A wins 60 and B wins 60. Any unmatched amount is returned before the pots are settled.
 
 **Does “chips” mean the same thing as my club balance?** In a page labelled **Test tables**, these are test chips. Check the notice under the Poker title.
 
@@ -907,6 +1247,23 @@ When Roulette is available, open **Lobby → your club → Roulette**. The lobby
 3. Read **Already placed** for the accepted amount in this round and **New total** for accepted plus draft. Read the amount beside **Place bets** for the new submission alone. Check the round countdown and available balance.
 4. Select **Place bets** only when you intend to submit that draft. Wait for confirmation and check the **Already placed** figure. The app can allow more selections while the round is open and limits permit. **Clear** and removal cover draft selections; accepted bets stay on the round.
 5. Once betting closes, watch the result. Your summary can show a net win, loss, break even or refund. It can separately show the total payout or that payout or refund is still being processed. Check the recorded round number and the wallet before treating an amount as settled.
+
+### Read the spots and calculate a round
+
+**European** has pockets 0 and 1–36. **American** adds a separate 00. Both versions keep 0 and 00 outside the color, odd/even, low/high, dozen and column groups. The zero area has its own supported splits and three-number bets. A European four-number zero corner covers 0–1–2–3. The American five-number basket covers 0–00–1–2–3.
+
+| Betting spot | Pockets covered | Profit for one unit when it wins |
+|---|---|---|
+| **Straight** | One pocket, including its zero if selected | 35 |
+| **Split** | Two adjacent or listed pockets | 17 |
+| **Street / Trio** | Three pockets | 11 |
+| **Corner** | Four listed pockets | 8 |
+| **American basket** | 0, 00, 1, 2 and 3 | 6 |
+| **Six line** | Six pockets on two neighboring rows | 5 |
+| **Dozen / Column** | Twelve pockets in that group | 2 |
+| **Red / Black**, **Odd / Even**, **Low / High** | Eighteen eligible numbered pockets | 1 |
+
+A winning selection pays the profit plus its wager. A losing selection pays zero. Suppose you placed 10 on red and 5 on number 17, and 17 (black) wins. Red pays zero. The straight pays **5 + 5 × 35 = 180** in total. The total wager was **15**, so the net result is **+165**. The wallet result can still read pending while the round is being confirmed.
 
 ### When something blocks submission
 
@@ -955,7 +1312,29 @@ Slot Machine is available when your membership in the selected club is active, t
 | **Pool Prize** | The guide shows what share of wagers contributes to this pool and how many consecutive Straights your own rolls must record in that club. On a qualifying roll, the pool is paid in addition to the normal payout. |
 | **Golden Wild** | If the club enables it, a roll can have a die changed under the displayed rule. A die is shown in gold only when its value changes. The guide shows the current chance and explains that Pool Prize eligibility uses the result after the change. |
 
-Examples of listed combinations include **Five of a Kind** (five or more matching dice, except six 6s); **Straight 1–6** (one of each number); **Four of a Kind**; **Three Pairs** (three distinct pairs); **All Evens**; **All Odds**; and **High Sum** (the six dice total more than 30). An example result or a previous win does not predict the next roll.
+#### Match the six dice in this order
+
+Start at the top and stop on the first match, even if the club set its multiplier to zero or a later row would pay more. Dice can appear in any order. The multipliers below are the default examples. Use the club’s current guide for its actual multipliers.
+
+| Priority | Combination | Exact condition | Example | Default payout |
+|---|---|---|---|---|
+| 1 | **Jackpot** | All six are 6. | 6, 6, 6, 6, 6, 6 | The jackpot amount at settlement. |
+| 2 | **Five of a Kind** | Five or six dice have the same value, after checking Jackpot. | 4, 4, 4, 4, 4, 2 | ×500 |
+| 3 | **Straight 1–6** | Exactly one die of each face from 1 through 6. | 3, 5, 1, 2, 6, 4 | ×200 |
+| 4 | **Four of a Kind** | Four dice share a face and no face appears five or more times. | 3, 3, 3, 3, 2, 5 | ×50 |
+| 5 | **Three Pairs** | Exactly three different faces with two dice each. | 2, 2, 4, 4, 5, 5 | ×20 |
+| 6 | **All Evens** | Every die is 2, 4 or 6, after checking the earlier rows. | 2, 2, 2, 4, 4, 6 | ×10 |
+| 7 | **All Odds** | Every die is 1, 3 or 5, after checking the earlier rows. | 1, 1, 1, 3, 3, 5 | ×10 |
+| 8 | **High Sum** | The six values total **more than 30**, after checking the earlier rows. | 6, 6, 5, 5, 5, 4 | ×3 |
+| 9 | **No win** | The roll matches none of the above. | 1, 2, 2, 3, 4, 5 | 0 |
+
+For example, **2, 2, 4, 4, 6, 6** is both Three Pairs and all even. It pays the Three Pairs row. With **20 units** wagered and that row set to **×20**, the payout is **400**. After subtracting the original 20-unit wager, the wallet is up **380 units**. If Three Pairs is set to **×0**, that same roll has zero payout. Another example is **6, 6, 5, 5, 4, 4**, which totals exactly 30 and still matches Three Pairs. Only sums above 30 qualify for the High Sum row when no earlier row applies.
+
+#### Calculate the Pool Prize and Golden Wild
+
+- **Pool Prize:** 2% of every settled wager contributes to this club’s shared pool, rounded down to the smallest unit of its currency. On your third consecutive Straight 1–6 **in this club**, you receive the whole pool including this roll’s 2% contribution, plus any Straight payout. The pool and your streak return to zero after that win. Any roll of yours in the same club that finishes without a Straight clears your streak. A Straight still counts when its ordinary multiplier is zero.
+- **Pool example:** You have two Straights in a row. The pool contains 998 units and you wager 100 on your next roll, which contributes 2. If this roll is also a Straight and that club pays ×20 for it, you receive **2,000 + 1,000 = 3,000**. With the same Straight multiplier set to zero, that third Straight would still pay the **1,000-unit pool**.
+- **Golden Wild:** When enabled, each roll has a 5% chance to select one random die. The game checks changing that die to each possible face and uses the result with the highest combination payout at the club’s current rates. The die can keep its original value and appears gold only if it changes. The game checks your Pool Prize streak using the final dice. For example, a result of **1, 2, 3, 4, 5, 5** can become a Straight if one of the 5s is selected and changing it to 6 produces the highest combination payout. The Straight then counts for the pool. A previous win or partial streak gives no information about the next dice roll.
 
 ### Read history and recent winners
 
@@ -1058,11 +1437,11 @@ See [Backgammon](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/back
 
 ### Contact support
 
-When you are signed in, open **Menu → Support & Help → FAQ & Help**. Search or browse the FAQ. If you still need help, select **Send Us Message** to open **Contact Us**.
+When you are signed in, open **Menu → Support & Help → Contact us** to use the private form. For help using a menu or feature, open **Help** in the footer where available. It opens the assistant panel on the same screen. See [Player menus](https://github.com/dr-odds/dr-odds-user-guide/blob/main/en/player-menus.md).
 
 1. In **Title**, summarize the issue in up to 120 characters. For example, “Club wallet payment still pending”.
 2. In **About**, describe the screen or menu, your club name, approximate date and time with time zone, your expected result, and what actually appeared. Include the exact on-screen error if possible. The form accepts up to 4,000 characters.
-3. Choose **Send** once. After a successful submission the app can take you back to FAQ & Help. If an error appears, check your connection and whether the message was submitted before trying again.
+3. Choose **Send** once. After successful submission, the app returns you to the previous screen. If an error appears, check your connection and whether the message was submitted before trying again.
 4. For a wallet issue, the transaction ID or payment reference can help support locate the exact record. Use the private support form for these details. For a game issue, include the game, club, format and match or table reference if visible.
 
 Use information from your own account. Never share a password, verification or recovery code, payment card details, or sign-in link. Before sharing a screenshot through a support channel that accepts images, remove other people’s private information and anything unrelated to the issue. If you cannot sign in, use the support contact offered by the official site or app. For club-specific roles, join requests and permissions, the club owner can also help.

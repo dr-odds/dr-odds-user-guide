@@ -26,7 +26,29 @@ Slot Machine is available when your membership in the selected club is active, t
 | **Pool Prize** | The guide shows what share of wagers contributes to this pool and how many consecutive Straights your own rolls must record in that club. On a qualifying roll, the pool is paid in addition to the normal payout. |
 | **Golden Wild** | If the club enables it, a roll can have a die changed under the displayed rule. A die is shown in gold only when its value changes. The guide shows the current chance and explains that Pool Prize eligibility uses the result after the change. |
 
-Examples of listed combinations include **Five of a Kind** (five or more matching dice, except six 6s); **Straight 1–6** (one of each number); **Four of a Kind**; **Three Pairs** (three distinct pairs); **All Evens**; **All Odds**; and **High Sum** (the six dice total more than 30). An example result or a previous win does not predict the next roll.
+### Match the six dice in this order
+
+Start at the top and stop on the first match, even if the club set its multiplier to zero or a later row would pay more. Dice can appear in any order. The multipliers below are the default examples. Use the club’s current guide for its actual multipliers.
+
+| Priority | Combination | Exact condition | Example | Default payout |
+|---|---|---|---|---|
+| 1 | **Jackpot** | All six are 6. | 6, 6, 6, 6, 6, 6 | The jackpot amount at settlement. |
+| 2 | **Five of a Kind** | Five or six dice have the same value, after checking Jackpot. | 4, 4, 4, 4, 4, 2 | ×500 |
+| 3 | **Straight 1–6** | Exactly one die of each face from 1 through 6. | 3, 5, 1, 2, 6, 4 | ×200 |
+| 4 | **Four of a Kind** | Four dice share a face and no face appears five or more times. | 3, 3, 3, 3, 2, 5 | ×50 |
+| 5 | **Three Pairs** | Exactly three different faces with two dice each. | 2, 2, 4, 4, 5, 5 | ×20 |
+| 6 | **All Evens** | Every die is 2, 4 or 6, after checking the earlier rows. | 2, 2, 2, 4, 4, 6 | ×10 |
+| 7 | **All Odds** | Every die is 1, 3 or 5, after checking the earlier rows. | 1, 1, 1, 3, 3, 5 | ×10 |
+| 8 | **High Sum** | The six values total **more than 30**, after checking the earlier rows. | 6, 6, 5, 5, 5, 4 | ×3 |
+| 9 | **No win** | The roll matches none of the above. | 1, 2, 2, 3, 4, 5 | 0 |
+
+For example, **2, 2, 4, 4, 6, 6** is both Three Pairs and all even. It pays the Three Pairs row. With **20 units** wagered and that row set to **×20**, the payout is **400**. After subtracting the original 20-unit wager, the wallet is up **380 units**. If Three Pairs is set to **×0**, that same roll has zero payout. Another example is **6, 6, 5, 5, 4, 4**, which totals exactly 30 and still matches Three Pairs. Only sums above 30 qualify for the High Sum row when no earlier row applies.
+
+### Calculate the Pool Prize and Golden Wild
+
+- **Pool Prize:** 2% of every settled wager contributes to this club’s shared pool, rounded down to the smallest unit of its currency. On your third consecutive Straight 1–6 **in this club**, you receive the whole pool including this roll’s 2% contribution, plus any Straight payout. The pool and your streak return to zero after that win. Any roll of yours in the same club that finishes without a Straight clears your streak. A Straight still counts when its ordinary multiplier is zero.
+- **Pool example:** You have two Straights in a row. The pool contains 998 units and you wager 100 on your next roll, which contributes 2. If this roll is also a Straight and that club pays ×20 for it, you receive **2,000 + 1,000 = 3,000**. With the same Straight multiplier set to zero, that third Straight would still pay the **1,000-unit pool**.
+- **Golden Wild:** When enabled, each roll has a 5% chance to select one random die. The game checks changing that die to each possible face and uses the result with the highest combination payout at the club’s current rates. The die can keep its original value and appears gold only if it changes. The game checks your Pool Prize streak using the final dice. For example, a result of **1, 2, 3, 4, 5, 5** can become a Straight if one of the 5s is selected and changing it to 6 produces the highest combination payout. The Straight then counts for the pool. A previous win or partial streak gives no information about the next dice roll.
 
 ## Read history and recent winners
 

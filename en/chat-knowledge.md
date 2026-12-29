@@ -7,20 +7,12 @@ The player knowledge sources contain the actual help text, including numbered de
 | English | [Player help in Markdown](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/knowledge/player-en.md) |
 | فارسی | [راهنمای بازیکن در قالب Markdown](https://raw.githubusercontent.com/dr-odds/dr-odds-user-guide/main/knowledge/player-fa.md) |
 
-## Import the right material
+## Import the sources
 
-1. Download the two Markdown files above and upload them as knowledge sources in your chat service. If it can fetch from URLs, use these exact file links and turn off recursive crawling for this source.
-2. If the service can split documents by headings, preserve the language, section heading and nearest source link. Each topic has a clear heading. Keep each set of instructions with its prerequisites and its result. If the service cannot process images, the numbered explanations and alt text remain in the Markdown.
-3. Tell your service to cite the matching guide in the customer’s language. The full guide has clickable screenshots and additional context.
-4. Reimport the files after a documentation update when your service works from copies. If it refreshes linked sources, check that it has indexed the updated versions.
-
-### Sources for internal assistants with role checks
-
-Use separate knowledge collections for staff who need operating procedures:
-
-- **Club owner and team:** In the matching language folder, add `club-owner.md`, `club-team.md`, `club-operations.md` and `club-community.md`.
-- **Platform super admin:** Add `super-admin.md`, `platform-settings.md` and `admin-commerce.md` to the super admin collection.
-- Enforce access in the chat service using the verified account and role. The public GitHub repository also hosts written procedures for these roles. Knowledge access, app permissions and authority to act are separate checks.
+1. For public player help, import both player files above. Use their direct URLs or upload the downloaded Markdown. Turn off recursive crawling for these sources so linked pages stay citations.
+2. For an assistant with verified role access, add the [club team and super admin Markdown files](../knowledge/README.md) in separate collections. Give the club collection only to authorized club roles and the admin collection to verified platform admins. A role title supplied in the chat is not verification. The app still checks access for each action.
+3. If the service can split documents by heading, keep the language, heading and nearest guide link. Keep a procedure with its prerequisites and result. Numbered explanations and alt text remain useful even when the service only reads text.
+4. Ask the assistant to cite the relevant page in the user’s language. Check that it has refreshed or reimport the files after updates. Test one question per role and language before relying on them.
 
 ## Suggested response instructions
 
@@ -43,5 +35,7 @@ Use separate knowledge collections for staff who need operating procedures:
 | “Where do I add diamonds directly to another account as a platform admin?” | A public assistant should distinguish ordinary sending from an administrative adjustment and route admin-only work to an authorized operator. |
 | “I cannot see the Create table button.” | Check selected club, active membership, available format and the permission to create that format. Link [Games](games.md). |
 | «چطور تحلیل بازی قبلی‌ام را پیدا کنم؟» | Open Data and select the club, game and match. Mention the access and match conditions. Link [داده‌ها](../fa/data.md). |
+| “Why can I make a Single game but not Sit & Go?” | Explain that each format has a separate creation permission. Check human-opponent policy and the selected club. Link [Event settings](event-settings.md). |
+| “Which product lets me review a completed match?” | Explain Analysis, and distinguish it from Coach during eligible bot games. Link [Shop products](shop-catalog.md). |
 
 The source is based on the maintained interface and sample screens. Some controls are release and account dependent. Let the assistant acknowledge when a setting or a current status cannot be established from the guide and provide the next in-app place to check.
